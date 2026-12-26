@@ -20,7 +20,8 @@ function catalogo() {
       for (const r of c.recordings)
         (grabaciones[r.event_id] ??= []).push({ etiqueta: r.label, tipo: r.recording_type, clip: r.is_clip, video: r.has_video });
       for (const p of c.publications)
-        (videos[p.event_id] ??= []).push({ yt: p.youtube_id, titulo: p.title, alcance: p.coverage_claim, medio: p.media_claim, notas: p.notes });
+        (videos[p.event_id] ??= []).push({ yt: p.youtube_id, titulo: p.title, alcance: p.coverage_claim, medio: p.media_claim, notas: p.notes, orden: p.priority, calidad: p.quality, completo: p.complete_estimate, donde: p.playback });
+      for (const l of Object.values(videos)) l.sort((a, b) => a.orden - b.orden);
       const shows = c.events.map((e) => ({
         id: e.event_id.replace("nsbs-", ""),
         fecha: e.date, anio: e.year, mes: e.month, dia: e.day,
