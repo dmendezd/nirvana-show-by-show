@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-toner: #000000;
+  --color-caja: #1f1e1b;
+  --color-gris: #6d6a61;
+  --color-ceniza: #aaa698;
+  --color-etiqueta: #e8e3d5;
+  --color-boli: #1f35a3;
+  --font-sans: "Archivo Variable", "Arial Narrow", Arial, sans-serif;
+}
+
+@layer base {
+  html { color-scheme: dark; background: var(--color-toner); overflow-y: scroll; }
+  body { background: var(--color-toner); color: var(--color-etiqueta); font-size: 1.0625rem; line-height: 1.5; overflow-x: clip; }
+  a, button, select, input, summary { outline-offset: 3px; }
+  :focus-visible { outline: 3px solid currentColor; }
+  button, summary, select { cursor: pointer; }
+}
+
+@layer components {
+  .angosta { font-stretch: 62%; font-weight: 800; line-height: 0.92; letter-spacing: -0.005em; }
+  .marco { width: min(100% - 2rem, 77.5rem); margin-inline: auto; }
+  .enlace { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .enlace:hover { text-decoration-thickness: 3px; }
+
+  /* Repisa: un lomo por show */
+  .repisa { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.75rem; align-items: end; border-bottom: 5px solid var(--color-caja); }
+  .lomos { display: flex; flex-wrap: wrap; align-items: end; row-gap: 5px; }
+  .lomo { flex: none; width: 11px; height: 56px; padding-right: 1.5px; }
+  .lomo > i { display: block; height: 100%; }
+  .con-video { background: linear-gradient(var(--color-etiqueta) 0 9px, #000 9px 11px, var(--color-etiqueta) 11px 40px, #000 40px 42px, var(--color-etiqueta) 42px); }
+  .con-grabacion { background: linear-gradient(#5c5950 0 9px, #000 9px 11px, #5c5950 11px); }
+  .sin-grabacion { box-shadow: inset 0 0 0 1px #57544c; }
+  .lomo.activo > i, .lomo:hover > i { transform: translateY(-7px); }
+  .lomo > i { transition: transform 120ms ease-out; }
+  @media (max-width: 1160px) { .lomo { width: 1.28%; min-width: 8px; height: 40px; } .con-video { background: linear-gradient(var(--color-etiqueta) 0 6px, #000 6px 8px, var(--color-etiqueta) 8px); } }
+  @media (max-width: 600px) { .repisa { grid-template-columns: 3rem minmax(0, 1fr); } .lomo { width: 9px; height: 32px; } }
+  @media (prefers-reduced-motion: reduce) { .lomo > i { transition: none; } }
+
+  .campo { min-height: 2.75rem; border: 1px solid var(--color-gris); background: var(--color-toner); color: var(--color-etiqueta); padding: 0 0.75rem; font-size: 1rem; border-radius: 0; }
+  .boton { min-height: 2.75rem; padding: 0.5rem 1rem; font-weight: 650; border: 1px solid currentColor; display: inline-flex; align-items: center; }
+  .boton:hover, .boton[aria-pressed="true"] { background: var(--color-etiqueta); color: #000; }
+  .etiqueta .boton:hover, .etiqueta .boton[aria-pressed="true"] { background: var(--color-boli); border-color: var(--color-boli); color: #fff; }
+
+  /* Etiqueta de cinta */
+  .etiqueta { background: var(--color-etiqueta); color: #000; }
+}
