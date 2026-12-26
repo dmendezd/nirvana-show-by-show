@@ -1,6 +1,6 @@
 {
  "project": "Nirvana Show by Show",
- "schema_version": "0.8",
+ "schema_version": "0.9",
  "research_date": "2026-12-26",
  "scope": "Presentaciones de Nirvana 1987-1994 según la cronología de LiveNIRVANA. Las sesiones de radio van aparte, en radio_sessions. No incluye sesiones de estudio, ensayos privados ni conciertos cancelados.",
  "status": "No publicar: enlaces de YouTube sin comprobar; fechas basadas en una sola fuente",
@@ -1076,6 +1076,14 @@
   {
    "event_date": "1990-02-17",
    "reason": "Los dos videos hallados de Tijuana ya no están disponibles; buscar otra copia"
+  },
+  {
+   "event_date": "1988-06-15",
+   "reason": "MoPOP conserva un afiche de Bundle of Hiss y Nirvana en The Vogue, Seattle, con esa fecha (objeto 2016.35.1). No está en LiveNIRVANA ni en Wikipedia; pudo cancelarse"
+  },
+  {
+   "event_date": "1987-12-07",
+   "reason": "MoPOP titula así un afiche de D.O.A., Coffin Break y Nirvana en The Underground (objeto 2014.12.4). LiveNIRVANA y Wikipedia dan el 1 de diciembre de 1988 para ese lugar; revisar el afiche"
   }
  ],
  "events": [
@@ -1106,7 +1114,14 @@
     "result": "difiere",
     "note": "Wikipedia lo sitúa en julio de 1987, con dudas",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1987-03-aberdeen",
@@ -1134,7 +1149,8 @@
     "result": "difiere",
     "note": "Wikipedia ubica un primer show en Aberdeen a comienzos de abril de 1987",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1987-04-18-tacoma",
@@ -1162,7 +1178,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1987-05-01-olympia",
@@ -1190,7 +1207,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1987-06-12-tacoma",
@@ -1218,7 +1236,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1987-06-27-tacoma",
@@ -1246,7 +1265,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1987-08-09-tacoma",
@@ -1274,7 +1294,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-olympia",
@@ -1302,7 +1323,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 26 de marzo de 1988",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-01-23-tacoma",
@@ -1331,7 +1353,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1988-03-olympia",
@@ -1359,7 +1388,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 12 de marzo de 1988",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-03-19-tacoma",
@@ -1388,7 +1418,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Afiche dibujado por Kurt Cobain, museo MoPOP",
+     "url": "https://www.mopop.org/about-mopop/blog/posts/2018/april/nirvana-the-first-show-poster/"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1988-04-seattle",
@@ -1416,7 +1453,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 10 de abril de 1988",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-04-24-seattle",
@@ -1444,7 +1482,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-05-14-olympia",
@@ -1471,7 +1510,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-05-14-olympia-2",
@@ -1499,7 +1539,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-05-21-olympia",
@@ -1527,7 +1568,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-05-27-olympia",
@@ -1555,7 +1597,8 @@
     "result": "difiere",
     "note": "Wikipedia da el mismo día, pero en The Glass House",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-05-29-seattle",
@@ -1583,7 +1626,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-06-02-seattle",
@@ -1611,7 +1655,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-06-17-ellensburg",
@@ -1639,7 +1684,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-07-03-seattle",
@@ -1667,7 +1713,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-07-23-seattle",
@@ -1695,7 +1742,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-07-30-seattle",
@@ -1723,7 +1771,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-08-20-olympia",
@@ -1751,7 +1800,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-08-29-seattle",
@@ -1779,7 +1829,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-10-bainbridge-island",
@@ -1807,7 +1858,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 23 de octubre de 1988",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-10-28-seattle",
@@ -1835,7 +1887,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-10-30-olympia",
@@ -1864,7 +1917,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-11-23-bellingham",
@@ -1892,7 +1946,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Afiche sin año indicado, museo MoPOP",
+     "url": "https://mopop.emuseum.com/objects/154888/skin-yard-nirvana-and-coffin-break-at-speedy-otubbs-bell"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1988-12-01-seattle",
@@ -1920,7 +1981,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-12-21-hoquiam",
@@ -1949,7 +2011,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-12-21-aberdeen",
@@ -1976,7 +2039,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1988-12-28-seattle",
@@ -2005,7 +2069,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-01-06-portland",
@@ -2033,7 +2098,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-02-07-olympia",
@@ -2062,7 +2128,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 5 de febrero de 1989",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-02-10-san-francisco",
@@ -2090,7 +2157,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-02-11-san-jose",
@@ -2118,7 +2186,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-02-25-seattle",
@@ -2147,7 +2216,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-04-01-olympia",
@@ -2175,7 +2245,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-04-07-seattle",
@@ -2203,7 +2274,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-04-14-ellensburg",
@@ -2231,7 +2303,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-04-26-seattle",
@@ -2259,7 +2332,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-05-26-auburn",
@@ -2288,7 +2362,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-09-seattle",
@@ -2317,7 +2392,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-10-portland",
@@ -2345,7 +2421,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-16-olympia",
@@ -2373,7 +2450,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-21-seattle",
@@ -2402,7 +2480,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-22-san-francisco",
@@ -2430,7 +2509,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-23-los-angeles",
@@ -2459,7 +2539,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1989-06-24-los-angeles",
@@ -2488,7 +2575,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-25-tempe",
@@ -2516,7 +2604,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-27-santa-fe",
@@ -2545,7 +2634,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-06-30-san-antonio",
@@ -2573,7 +2663,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-01-houston",
@@ -2601,7 +2692,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-02-fort-worth",
@@ -2629,7 +2721,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-03-dallas",
@@ -2657,7 +2750,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-05-iowa-city",
@@ -2685,7 +2779,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-06-minneapolis",
@@ -2713,7 +2808,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-07-madison",
@@ -2742,7 +2838,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-08-chicago",
@@ -2771,7 +2868,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-09-wilkinsburg",
@@ -2799,7 +2897,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-12-philadelphia",
@@ -2828,7 +2927,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-13-hoboken",
@@ -2857,7 +2957,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-15-jamaica-plain",
@@ -2886,7 +2987,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-07-18-new-york",
@@ -2915,7 +3017,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-08-26-seattle",
@@ -2944,7 +3047,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-09-26-seattle",
@@ -2972,7 +3076,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-09-28-minneapolis",
@@ -3000,7 +3105,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-09-30-chicago",
@@ -3029,7 +3135,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-01-champaign",
@@ -3057,7 +3164,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-02-kalamazoo",
@@ -3085,7 +3193,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-03-ann-arbor",
@@ -3114,7 +3223,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-06-cincinnati",
@@ -3143,7 +3253,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-07-lawrence",
@@ -3171,7 +3282,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-08-omaha",
@@ -3200,7 +3312,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-11-denver",
@@ -3229,7 +3342,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-12-boulder",
@@ -3257,7 +3371,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 13 de octubre de 1989",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-13-boise",
@@ -3284,7 +3399,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-23-newcastle-upon-tyne",
@@ -3313,7 +3429,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-24-manchester",
@@ -3342,7 +3459,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-25-leeds",
@@ -3371,7 +3489,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-27-london",
@@ -3400,7 +3519,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-28-portsmouth",
@@ -3429,7 +3549,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-29-birmingham",
@@ -3458,7 +3579,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-10-30-norwich",
@@ -3487,7 +3609,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-01-rotterdam",
@@ -3516,7 +3639,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-02-groningen",
@@ -3545,7 +3669,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-03-utrecht",
@@ -3574,7 +3699,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-04-apeldoorn",
@@ -3602,7 +3728,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-05-amsterdam",
@@ -3631,7 +3758,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-07-monchengladbach",
@@ -3660,7 +3788,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-08-koln",
@@ -3689,7 +3818,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-09-hannover",
@@ -3718,7 +3848,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-10-enger",
@@ -3747,7 +3878,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-11-berlin",
@@ -3776,7 +3908,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-12-oldenburg",
@@ -3805,7 +3938,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-13-hamburg",
@@ -3834,7 +3968,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-15-heidelberg",
@@ -3863,7 +3998,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-16-nurnberg",
@@ -3892,7 +4028,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-17-gammelsdorf",
@@ -3921,7 +4058,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-18-hanau",
@@ -3950,7 +4088,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-20-linz",
@@ -3979,7 +4118,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-21-budapest",
@@ -4007,7 +4147,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-22-wien",
@@ -4036,7 +4177,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-23-graz",
@@ -4064,7 +4206,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-24-hohenems",
@@ -4092,7 +4235,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-25-fribourg",
@@ -4120,7 +4264,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-26-mezzago",
@@ -4147,7 +4292,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-26-mezzago-2",
@@ -4176,7 +4322,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-27-roma",
@@ -4205,7 +4352,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-29-geneve",
@@ -4234,7 +4382,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-11-30-zurich",
@@ -4262,7 +4411,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-12-01-issy-les-moulineaux",
@@ -4291,7 +4441,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-12-02-gent",
@@ -4320,7 +4471,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1989-12-03-london",
@@ -4349,7 +4501,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-01-06-seattle",
@@ -4378,7 +4537,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-01-12-portland",
@@ -4407,7 +4567,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-01-19-olympia",
@@ -4436,7 +4597,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-01-20-tacoma",
@@ -4465,7 +4627,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-09-portland",
@@ -4514,7 +4677,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Bleach, edición 20.º aniversario (2009)",
+     "url": "https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-02-11-san-jose",
@@ -4543,7 +4713,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-12-sacramento",
@@ -4572,7 +4743,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-14-san-francisco",
@@ -4600,7 +4772,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-14-san-francisco-2",
@@ -4629,7 +4802,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-15-los-angeles",
@@ -4658,7 +4832,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-16-long-beach",
@@ -4687,7 +4862,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-02-17-tijuana",
@@ -4716,7 +4898,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-19-phoenix",
@@ -4745,7 +4928,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-02-21-chico",
@@ -4773,7 +4957,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-03-12-vancouver",
@@ -4802,7 +4987,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-carbondale",
@@ -4830,7 +5016,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 4 de julio de 1989",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-01-chicago",
@@ -4859,7 +5046,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-06-madison",
@@ -4887,7 +5075,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Volante, Wisconsin Historical Society",
+     "url": "https://www.wisconsinhistory.org/record/image/W013KV8/nirvana-music-flyer"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-04-08-milwaukee",
@@ -4915,7 +5110,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-09-minneapolis",
@@ -4943,7 +5139,8 @@
     "result": "difiere",
     "note": "Wikipedia nombra la sala como First Avenue",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-10-ann-arbor",
@@ -4972,7 +5169,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-16-toronto",
@@ -5001,7 +5199,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-17-montreal",
@@ -5030,7 +5229,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-18-cambridge",
@@ -5059,7 +5259,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-20-swarthmore",
@@ -5088,7 +5289,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-21-cambridge",
@@ -5116,7 +5318,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-26-new-york",
@@ -5145,7 +5348,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-27-amherst",
@@ -5173,7 +5377,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-28-hoboken",
@@ -5202,7 +5407,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-29-washington",
@@ -5231,7 +5437,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-04-30-philadelphia",
@@ -5259,7 +5466,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-01-chapel-hill",
@@ -5288,7 +5496,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-02-charlotte",
@@ -5317,7 +5526,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-04-tampa",
@@ -5346,7 +5556,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-05-jacksonville-beach",
@@ -5374,7 +5585,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-06-atlanta",
@@ -5403,7 +5615,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-09-columbus",
@@ -5431,7 +5644,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-10-cincinnati",
@@ -5459,7 +5673,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-13-lincoln",
@@ -5488,7 +5703,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-05-14-denver",
@@ -5516,7 +5732,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-16-las-vegas",
@@ -5544,7 +5761,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-17-los-angeles",
@@ -5573,7 +5791,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-19-san-diego",
@@ -5602,7 +5821,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-20-sacramento",
@@ -5631,7 +5851,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-21-san-francisco",
@@ -5659,7 +5880,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-23-portland",
@@ -5688,7 +5910,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-24-seattle",
@@ -5717,7 +5940,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-08-25-vancouver",
@@ -5745,7 +5969,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-09-22-seattle",
@@ -5774,7 +5999,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-10-11-olympia",
@@ -5803,7 +6035,19 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    },
+    {
+     "type": "museo",
+     "label": "Letrero del show, museo MoPOP",
+     "url": "https://www.mopop.org/blog/posts/nirvanas-grand-finale-a-conversation-with-jacob-mcmurray"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1990-10-17-olympia",
@@ -5831,7 +6075,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-23-birmingham",
@@ -5860,7 +6105,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-24-london",
@@ -5889,7 +6135,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-25-leeds",
@@ -5918,7 +6165,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-26-edinburgh",
@@ -5947,7 +6195,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-27-nottingham",
@@ -5976,7 +6225,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-10-29-norwich",
@@ -6005,7 +6255,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-11-25-seattle",
@@ -6034,7 +6285,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1990-12-31-portland",
@@ -6062,7 +6314,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-01-18-olympia",
@@ -6091,7 +6344,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-02-09-olympia",
@@ -6118,7 +6372,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-03-02-boise",
@@ -6147,7 +6402,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-03-04-calgary",
@@ -6176,7 +6432,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-03-05-edmonton",
@@ -6204,7 +6461,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-03-07-victoria",
@@ -6232,7 +6490,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 9 de marzo de 1991",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-03-08-vancouver",
@@ -6261,7 +6520,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-04-13-olympia",
@@ -6289,7 +6549,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-04-17-seattle",
@@ -6318,7 +6579,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-05-29-los-angeles",
@@ -6347,7 +6615,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-08-olympia",
@@ -6375,7 +6644,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-10-englewood",
@@ -6404,7 +6674,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-11-salt-lake-city",
@@ -6432,7 +6703,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-13-san-francisco",
@@ -6461,7 +6733,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-14-los-angeles",
@@ -6490,7 +6763,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-15-tijuana",
@@ -6518,7 +6792,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-17-sacramento",
@@ -6547,7 +6822,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-18-santa-cruz",
@@ -6576,7 +6852,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-06-20-portland",
@@ -6605,7 +6882,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-15-west-hollywood",
@@ -6633,7 +6911,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-20-cork",
@@ -6662,7 +6941,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-21-dun-laoghaire",
@@ -6690,7 +6970,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-23-reading",
@@ -6719,7 +7000,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-24-koln",
@@ -6748,7 +7030,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-25-hasselt",
@@ -6777,7 +7060,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-27-bremen",
@@ -6806,7 +7090,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-28-halle",
@@ -6834,7 +7119,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-29-stuttgart",
@@ -6862,7 +7148,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-08-30-nurnberg",
@@ -6890,7 +7177,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-01-rotterdam",
@@ -6919,7 +7207,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-16-seattle",
@@ -6948,7 +7237,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-20-toronto",
@@ -6977,7 +7267,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-21-montreal",
@@ -7006,7 +7297,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-23-boston",
@@ -7035,7 +7327,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-24-boston",
@@ -7064,7 +7357,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-25-providence",
@@ -7093,7 +7387,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-26-new-haven",
@@ -7122,7 +7417,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-27-new-york",
@@ -7150,7 +7446,8 @@
     "result": "difiere",
     "note": "Wikipedia da el 28 de septiembre de 1991",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-27-trenton",
@@ -7179,7 +7476,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-28-new-york",
@@ -7208,7 +7506,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-09-30-pittsburgh",
@@ -7237,7 +7536,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-01-philadelphia",
@@ -7266,7 +7566,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-02-washington",
@@ -7295,7 +7596,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-04-chapel-hill",
@@ -7324,7 +7626,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-05-athens",
@@ -7352,7 +7655,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-06-atlanta",
@@ -7381,7 +7685,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-07-memphis",
@@ -7409,7 +7714,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-09-columbus",
@@ -7437,7 +7743,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-10-cleveland",
@@ -7466,7 +7773,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-11-detroit",
@@ -7495,7 +7803,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-12-chicago",
@@ -7524,7 +7833,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-14-minneapolis",
@@ -7553,7 +7863,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-14-minneapolis-2",
@@ -7582,7 +7893,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-16-st-louis",
@@ -7610,7 +7922,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-17-lawrence",
@@ -7639,7 +7952,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-19-dallas",
@@ -7668,7 +7982,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-10-20-houston",
@@ -7696,7 +8017,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-21-austin",
@@ -7725,7 +8047,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-21-austin-2",
@@ -7754,7 +8077,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-23-tempe",
@@ -7783,7 +8107,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-24-san-diego",
@@ -7812,7 +8137,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-24-tijuana",
@@ -7840,7 +8166,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-25-los-angeles",
@@ -7869,7 +8196,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-26-san-francisco",
@@ -7898,7 +8226,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-27-los-angeles",
@@ -7927,7 +8256,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-29-portland",
@@ -7956,7 +8286,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-30-vancouver",
@@ -7985,7 +8316,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-10-31-seattle",
@@ -8047,7 +8379,29 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live at the Paramount (2011)",
+     "url": "https://en.wikipedia.org/wiki/Live_at_the_Paramount_(video)"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-11-04-bristol",
@@ -8076,7 +8430,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-05-london",
@@ -8105,7 +8460,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-06-wolverhampton",
@@ -8134,7 +8490,8 @@
     "result": "difiere",
     "note": "Wikipedia da el mismo día, pero en Wolverhampton Civic Hall",
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-08-london",
@@ -8163,7 +8520,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-10-berlin",
@@ -8192,7 +8550,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-11-hamburg",
@@ -8221,7 +8580,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-12-frankfurt",
@@ -8249,7 +8609,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-13-munchen",
@@ -8278,7 +8639,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-14-wien",
@@ -8307,7 +8669,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-16-muggia",
@@ -8336,7 +8699,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-17-mezzago",
@@ -8365,7 +8729,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-19-roma",
@@ -8394,7 +8759,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-11-20-baricella",
@@ -8423,7 +8795,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-23-gent",
@@ -8452,7 +8825,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-25-amsterdam",
@@ -8507,7 +8881,24 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Nevermind, edición 30.º aniversario (2021)",
+     "url": "https://hypebeast.com/2021/9/nirvana-nevermind-30th-anniversary-deluxe-reissue-release-info"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-11-26-bradford",
@@ -8536,7 +8927,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-27-borehamwood",
@@ -8565,7 +8957,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-11-27-birmingham",
@@ -8594,7 +8993,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-28-sheffield",
@@ -8623,7 +9023,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-29-edinburgh",
@@ -8652,7 +9053,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-11-30-glasgow",
@@ -8681,7 +9083,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-01-edinburgh",
@@ -8710,7 +9113,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-02-newcastle-upon-tyne",
@@ -8739,7 +9143,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-03-nottingham",
@@ -8768,7 +9173,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-04-manchester",
@@ -8797,7 +9203,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-05-london",
@@ -8826,7 +9233,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-06-london",
@@ -8855,7 +9263,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-12-07-rennes",
@@ -8884,7 +9299,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-27-los-angeles",
@@ -8912,7 +9328,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-28-del-mar",
@@ -8962,7 +9379,19 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Nevermind, edición 30.º aniversario (2021)",
+     "url": "https://hypebeast.com/2021/9/nirvana-nevermind-30th-anniversary-deluxe-reissue-release-info"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1991-12-29-tempe",
@@ -8991,7 +9420,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1991-12-31-daly-city",
@@ -9020,7 +9450,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-02-salem",
@@ -9049,7 +9480,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-10-new-york",
@@ -9078,7 +9510,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-11-new-york",
@@ -9107,7 +9540,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-15-seattle",
@@ -9135,7 +9569,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-24-sydney",
@@ -9164,7 +9599,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-25-sydney",
@@ -9193,7 +9629,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-26-gold-coast",
@@ -9221,7 +9658,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-27-brisbane",
@@ -9249,7 +9687,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-30-adelaide",
@@ -9278,7 +9717,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-01-31-melbourne-st-kilda",
@@ -9307,7 +9747,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
@@ -9362,7 +9803,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Nevermind, edición 30.º aniversario (2021)",
+     "url": "https://hypebeast.com/2021/9/nirvana-nevermind-30th-anniversary-deluxe-reissue-release-info"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-02-02-melbourne-st-kilda",
@@ -9390,7 +9838,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-05-canberra",
@@ -9419,7 +9868,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-06-sydney",
@@ -9448,7 +9898,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-07-sydney",
@@ -9477,7 +9928,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-09-auckland",
@@ -9506,7 +9958,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-14-osaka",
@@ -9535,7 +9988,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-02-16-nagoya",
@@ -9564,7 +10024,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-17-kawasaki",
@@ -9593,7 +10054,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-19-tokyo",
@@ -9647,7 +10109,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Nevermind, edición 30.º aniversario (2021)",
+     "url": "https://hypebeast.com/2021/9/nirvana-nevermind-30th-anniversary-deluxe-reissue-release-info"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-02-21-honolulu",
@@ -9676,7 +10145,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-02-22-honolulu",
@@ -9705,7 +10175,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-06-21-dublin",
@@ -9734,7 +10211,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-06-22-belfast",
@@ -9763,7 +10241,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-06-24-paris",
@@ -9792,7 +10271,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-06-26-roskilde",
@@ -9821,7 +10301,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-06-27-turku",
@@ -9850,7 +10337,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-06-28-oslo",
@@ -9879,7 +10367,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-06-30-stockholm",
@@ -9908,7 +10397,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-07-02-valencia",
@@ -9937,7 +10427,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-07-03-madrid",
@@ -9966,7 +10457,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-07-04-bilbao",
@@ -9995,7 +10487,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-08-30-reading",
@@ -10062,7 +10555,24 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live at Reading (2009)",
+     "url": "https://www.musica.com/nirvana/live-at-reading/canciones-del-disco"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-09-09-los-angeles",
@@ -10091,7 +10601,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-09-10-portland",
@@ -10120,7 +10631,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-09-11-seattle",
@@ -10149,7 +10661,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-09-26-castaic",
@@ -10178,7 +10697,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-09-26-castaic-2",
@@ -10207,7 +10727,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-10-03-bellingham",
@@ -10236,7 +10757,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-10-04-seattle",
@@ -10265,7 +10787,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "With the Lights Out (2004)",
+     "url": "https://en.wikipedia.org/wiki/With_the_Lights_Out"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1992-10-04-seattle-2",
@@ -10292,7 +10821,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-10-29-buenos-aires",
@@ -10319,7 +10849,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1992-10-30-buenos-aires",
@@ -10348,7 +10879,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Setlist original, museo MoPOP",
+     "url": "https://mopop.emuseum.com/objects/150904/nirvana-set-list-for-concert-in-buenos-aires-argentina"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-01-16-sao-paulo",
@@ -10364,7 +10902,36 @@
    "counts_as_nirvana_show": true,
    "confidence_level": "documentada",
    "band_members": null,
-   "setlist": null,
+   "setlist": {
+    "basis": "manuscrito",
+    "release": null,
+    "songs": [
+     "School",
+     "Drain You",
+     "Breed",
+     "Sliver",
+     "In Bloom",
+     "About a Girl",
+     "Dive",
+     "Come as You Are",
+     "Molly's Lips",
+     "Lithium",
+     "Polly",
+     "D-7",
+     "Smells Like Teen Spirit",
+     "On a Plain",
+     "Negative Creep",
+     "Been a Son",
+     "Something in the Way",
+     "Blew",
+     "Aneurysm",
+     "Territorial Pissings"
+    ],
+    "note": "Según el museo, probablemente faltan canciones de los bises",
+    "sources": [
+     "https://mopop.emuseum.com/objects/87231/nirvana-set-list-handwriten-by-dave-grohl-for-concert-in-sao"
+    ]
+   },
    "historical_sources": [
     "https://www.livenirvana.com/concerts/93.php",
     "https://www.livenirvana.com/concerts/glance.php",
@@ -10377,7 +10944,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Setlist escrito por Dave Grohl, museo MoPOP",
+     "url": "https://mopop.emuseum.com/objects/87231/nirvana-set-list-handwriten-by-dave-grohl-for-concert-in-sao"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-01-18-rio-de-janeiro",
@@ -10404,7 +10978,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-01-23-rio-de-janeiro",
@@ -10433,7 +11008,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live! Tonight! Sold Out!! (1994)",
+     "url": "https://en.wikipedia.org/wiki/Live!_Tonight!_Sold_Out!!"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-04-09-daly-city",
@@ -10462,7 +11044,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-07-23-new-york",
@@ -10491,7 +11074,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-08-06-seattle",
@@ -10520,7 +11104,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-09-08-los-angeles",
@@ -10548,7 +11133,8 @@
     "result": "no_aparece",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-09-25-new-york",
@@ -10577,7 +11163,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-18-phoenix",
@@ -10606,7 +11193,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-19-albuquerque",
@@ -10635,7 +11223,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-21-kansas-city",
@@ -10664,7 +11253,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-22-davenport",
@@ -10693,7 +11283,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-23-chicago",
@@ -10722,7 +11313,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-25-chicago",
@@ -10750,7 +11342,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-26-milwaukee",
@@ -10779,7 +11372,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-27-kalamazoo",
@@ -10807,7 +11401,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-29-detroit",
@@ -10836,7 +11431,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-30-dayton",
@@ -10865,7 +11461,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-10-31-akron",
@@ -10894,7 +11491,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-02-verdun",
@@ -10923,7 +11521,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-04-toronto",
@@ -10952,7 +11551,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-05-amherst",
@@ -10981,7 +11581,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-07-williamsburg",
@@ -11010,7 +11611,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-08-philadelphia",
@@ -11039,7 +11641,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-09-bethlehem",
@@ -11068,7 +11671,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-10-springfield",
@@ -11097,7 +11701,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-11-12-fitchburg",
@@ -11126,7 +11737,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-13-washington",
@@ -11155,7 +11767,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-14-new-york",
@@ -11184,7 +11797,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-15-new-york",
@@ -11213,7 +11827,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-18-new-york",
@@ -11273,7 +11888,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "MTV Unplugged in New York (1994)",
+     "url": "https://en.wikipedia.org/wiki/MTV_Unplugged_in_New_York"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-11-26-jacksonville",
@@ -11301,7 +11923,14 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "museo",
+     "label": "Setlist original, museo MoPOP (citado en esta página)",
+     "url": "https://mopop.emuseum.com/objects/87231/nirvana-set-list-handwriten-by-dave-grohl-for-concert-in-sao"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-11-27-miami",
@@ -11330,7 +11959,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-28-lakeland",
@@ -11358,7 +11988,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-11-29-atlanta",
@@ -11387,7 +12018,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-01-birmingham",
@@ -11416,7 +12048,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-02-tallahassee",
@@ -11445,7 +12078,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-03-new-orleans",
@@ -11474,7 +12108,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-05-dallas",
@@ -11503,7 +12138,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-06-houston",
@@ -11531,7 +12167,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-08-oklahoma-city",
@@ -11560,7 +12197,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-09-omaha",
@@ -11588,7 +12226,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-10-saint-paul",
@@ -11617,7 +12256,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-13-seattle",
@@ -11678,7 +12318,19 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "Live and Loud",
+     "url": "https://en.wikipedia.org/wiki/Live_and_Loud_(Nirvana_album)"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-12-14-salem",
@@ -11707,7 +12359,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-15-boise",
@@ -11735,7 +12388,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-16-ogden",
@@ -11763,7 +12417,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-18-denver",
@@ -11792,7 +12447,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-29-san-diego",
@@ -11821,7 +12477,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1993-12-30-inglewood",
@@ -11884,7 +12541,19 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "In Utero, edición 30.º aniversario (2023)",
+     "url": "https://radiox.co.uk/artists/nirvana/30th-anniversary-edition-of-in-utero-release-date-track-listing"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1993-12-31-oakland",
@@ -11913,7 +12582,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-01-01-central-point",
@@ -11941,7 +12611,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-01-03-vancouver",
@@ -11969,7 +12640,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-01-04-vancouver",
@@ -11998,7 +12670,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-01-06-spokane",
@@ -12027,7 +12700,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-01-07-seattle",
@@ -12091,7 +12765,19 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": [
+    {
+     "type": "edicion_oficial",
+     "label": "In Utero, edición 30.º aniversario (2023)",
+     "url": "https://radiox.co.uk/artists/nirvana/30th-anniversary-edition-of-in-utero-release-date-track-listing"
+    },
+    {
+     "type": "edicion_oficial",
+     "label": "From the Muddy Banks of the Wishkah (1996)",
+     "url": "https://en.wikipedia.org/wiki/From_the_Muddy_Banks_of_the_Wishkah"
+    }
+   ]
   },
   {
    "event_id": "nsbs-1994-01-08-seattle",
@@ -12120,7 +12806,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-04-paris",
@@ -12149,7 +12836,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-06-cascais",
@@ -12178,7 +12866,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-08-madrid",
@@ -12207,7 +12896,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-09-barcelona",
@@ -12236,7 +12926,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-10-toulouse",
@@ -12265,7 +12956,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-12-toulon",
@@ -12294,7 +12986,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-14-paris",
@@ -12323,7 +13016,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-16-rennes",
@@ -12352,7 +13046,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-18-grenoble",
@@ -12381,7 +13076,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-19-neuchatel",
@@ -12409,7 +13105,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-21-modena",
@@ -12438,7 +13135,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-22-roma",
@@ -12467,7 +13165,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-23-roma",
@@ -12496,7 +13195,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-24-milano",
@@ -12525,7 +13225,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-25-milano",
@@ -12554,7 +13255,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-02-27-ljubljana",
@@ -12583,7 +13285,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   },
   {
    "event_id": "nsbs-1994-03-01-munchen",
@@ -12612,7 +13315,8 @@
     "result": "coincide",
     "note": null,
     "checked": "2026-12-26"
-   }
+   },
+   "evidence": null
   }
  ],
  "recordings": [
