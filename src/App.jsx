@@ -314,6 +314,15 @@ function Ficha({ show: s }) {
               <a className="boton mt-4" href={aviso} target="_blank" rel="noopener noreferrer">Avisar de una grabación</a>
             </div>
           )}
+          {s.setlist && (
+            <section>
+              <h2 className="angosta text-3xl">Setlist</h2>
+              <p className="mt-2 max-w-[62ch] text-ceniza">Según la edición oficial {s.setlist.release}. El show pudo incluir algo más.{s.setlist.note ? ` ${s.setlist.note}.` : ""}</p>
+              <ol className="mt-3 list-decimal gap-x-10 pl-8 text-lg marker:text-ceniza sm:columns-2">
+                {s.setlist.songs.map((c, n) => <li key={n} className="break-inside-avoid py-1">{c}</li>)}
+              </ol>
+            </section>
+          )}
           {ordenados.length > 1 && (
             <section>
               <h2 className="angosta text-3xl">Otras publicaciones de este show</h2>
@@ -349,12 +358,19 @@ function Ficha({ show: s }) {
             <h2 className="angosta text-3xl">Qué tan seguro es</h2>
             <p className="mt-2">{s.confianza === "documentada" ? "Presentación documentada." : "Presentación probable: las fuentes no la dan por confirmada."}</p>
             {video && <p className="mt-2 text-ceniza">Videos sin verificar. La fecha y el alcance vienen de los títulos; nadie los ha contrastado todavía.</p>}
-            <p className="mt-2 text-ceniza">Setlist y formación pendientes de investigar.</p>
+            <p className="mt-2">{CONTRASTE[s.contraste.result]}{s.contraste.note ? ` ${s.contraste.note}.` : ""}</p>
+            {!(s.setlist && s.formacion) && <p className="mt-2 text-ceniza">{s.setlist ? "Formación pendiente" : "Setlist y formación pendientes"} de investigar.</p>}
           </section>
+          {s.formacion && (
+            <section>
+              <h2 className="angosta text-3xl">Formación</h2>
+              <ul className="mt-2">{s.formacion.map((f) => <li key={f}>{f}</li>)}</ul>
+            </section>
+          )}
           <section>
             <h2 className="angosta text-3xl">Fuentes</h2>
             <ul className="mt-2">
-              {s.fuentes.map((f) => <li key={f}><a className="enlace [overflow-wrap:anywhere]" href={f} target="_blank" rel="noopener noreferrer">{f.replace(/^https?:\/\/(www\.)?/, "")}</a></li>)}
+              {[...new Set([...s.fuentes, ...(s.setlist?.sources ?? [])])].map((f) => <li key={f}><a className="enlace [overflow-wrap:anywhere]" href={f} target="_blank" rel="noopener noreferrer">{f.replace(/^https?:\/\/(www\.)?/, "")}</a></li>)}
             </ul>
             <a className="boton mt-5" href={aviso} target="_blank" rel="noopener noreferrer">Corregir esta ficha</a>
           </section>
@@ -368,6 +384,12 @@ function Ficha({ show: s }) {
     </article>
   );
 }
+
+const CONTRASTE = {
+  coincide: "La fecha y el lugar coinciden en LiveNIRVANA y Wikipedia.",
+  difiere: "Las fuentes no coinciden. Aquí usamos los datos de LiveNIRVANA.",
+  no_aparece: "Wikipedia no la incluye en su lista. Por ahora solo consta en LiveNIRVANA.",
+};
 
 const Vecino = ({ s, t, derecha }) => (
   <a href={`#show-${s.id}`} className={`group block py-2 ${derecha ? "sm:text-right" : ""}`}>
@@ -399,7 +421,7 @@ function Acerca() {
         <p className="text-xl">Nirvana Show by Show reúne en un solo lugar las presentaciones en vivo de Nirvana entre 1987 y 1994, con las grabaciones que se conocen y los videos que siguen en YouTube.</p>
         <section><h2 className="angosta text-3xl">Un proyecto de fans</h2><p className="mt-2">Es independiente, gratuito y no oficial. No tiene relación con la banda, sus integrantes, su sello ni sus herederos.</p></section>
         <section><h2 className="angosta text-3xl">Los videos</h2><p className="mt-2">Este sitio no aloja ni descarga videos. Todo se reproduce con el reproductor oficial de YouTube, desde el canal que lo publicó. YouTube solo se carga cuando presionas Reproducir. Si un video desaparece, la ficha queda.</p></section>
-        <section><h2 className="angosta text-3xl">Qué está verificado</h2><p className="mt-2">Las fechas vienen por ahora de una sola fuente, <a className="enlace" href="https://www.livenirvana.com/" target="_blank" rel="noopener noreferrer">LiveNIRVANA</a>. Los videos se enlazaron por su título y falta mirarlos uno a uno. Lo que no sabemos aparece como desconocido o pendiente.</p></section>
+        <section><h2 className="angosta text-3xl">Qué está verificado</h2><p className="mt-2">Las fechas vienen de <a className="enlace" href="https://www.livenirvana.com/" target="_blank" rel="noopener noreferrer">LiveNIRVANA</a>. Las comparamos con la lista de Wikipedia: coinciden {shows.filter((s) => s.contraste.result === "coincide").length} de {shows.length}, y cada ficha explica las diferencias. Wikipedia puede haber tomado datos de LiveNIRVANA, así que la coincidencia ayuda, pero no prueba la fecha. Los setlists salen de ediciones oficiales. Los videos se enlazaron por su título y falta mirarlos uno a uno. Lo que no sabemos aparece como desconocido o pendiente.</p></section>
         <section><h2 className="angosta text-3xl">Correcciones</h2><p className="mt-2">Cada ficha tiene un botón para corregirla. Los avisos llegan a <a className="enlace" href={`${REPO}/issues`} target="_blank" rel="noopener noreferrer">GitHub</a> y requieren una cuenta gratuita.</p></section>
         <p className="text-ceniza">Catálogo actualizado el {+d} de {MESES[m - 1]} de {a}.</p>
       </div>
