@@ -27,7 +27,7 @@ function catalogo() {
         lugar: e.venue, ciudad: e.city, pais: e.country,
         tipo: e.event_type, nirvana: e.counts_as_nirvana_show, confianza: e.confidence_level,
         notas: e.notes, fuentes: e.historical_sources, destacado: e.featured_youtube_id,
-        contraste: e.cross_check, setlist: e.setlist, formacion: e.band_members,
+        contraste: e.cross_check, setlist: e.setlist, formacion: e.band_members, respaldo: e.evidence,
         grabaciones: grabaciones[e.event_id] ?? [],
         videos: videos[e.event_id] ?? [],
       }));
@@ -37,7 +37,7 @@ function catalogo() {
 }
 
 export default defineConfig(({ mode }) => ({
-  base: "/nirvana-show-by-show/",
+  base: "./",
   plugins: [catalogo(), react(), tailwindcss()],
   build: mode === "vista" ? { outDir: "vista", assetsInlineLimit: 1e7, modulePreload: false } : {},
 }));
