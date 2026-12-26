@@ -317,7 +317,7 @@ function Ficha({ show: s }) {
           {s.setlist && (
             <section>
               <h2 className="angosta text-3xl">Setlist</h2>
-              <p className="mt-2 max-w-[62ch] text-ceniza">Según la edición oficial {s.setlist.release}. El show pudo incluir algo más.{s.setlist.note ? ` ${s.setlist.note}.` : ""}</p>
+              <p className="mt-2 max-w-[62ch] text-ceniza">{s.setlist.basis === "manuscrito" ? "Según la lista que Dave Grohl escribió para el show." : `Según la edición oficial ${s.setlist.release}. El show pudo incluir algo más.`}{s.setlist.note ? ` ${s.setlist.note}.` : ""}</p>
               <ol className="mt-3 list-decimal gap-x-10 pl-8 text-lg marker:text-ceniza sm:columns-2">
                 {s.setlist.songs.map((c, n) => <li key={n} className="break-inside-avoid py-1">{c}</li>)}
               </ol>
@@ -359,6 +359,12 @@ function Ficha({ show: s }) {
             <p className="mt-2">{s.confianza === "documentada" ? "Presentación documentada." : "Presentación probable: las fuentes no la dan por confirmada."}</p>
             {video && <p className="mt-2 text-ceniza">Videos sin verificar. La fecha y el alcance vienen de los títulos; nadie los ha contrastado todavía.</p>}
             <p className="mt-2">{CONTRASTE[s.contraste.result]}{s.contraste.note ? ` ${s.contraste.note}.` : ""}</p>
+            {s.respaldo && (
+              <>
+                <p className="mt-2">También lo respaldan:</p>
+                <ul className="list-disc pl-5">{s.respaldo.map((r) => <li key={r.label}><a className="enlace" href={r.url} target="_blank" rel="noopener noreferrer">{r.label}</a></li>)}</ul>
+              </>
+            )}
             {!(s.setlist && s.formacion) && <p className="mt-2 text-ceniza">{s.setlist ? "Formación pendiente" : "Setlist y formación pendientes"} de investigar.</p>}
           </section>
           {s.formacion && (
@@ -421,7 +427,7 @@ function Acerca() {
         <p className="text-xl">Nirvana Show by Show reúne en un solo lugar las presentaciones en vivo de Nirvana entre 1987 y 1994, con las grabaciones que se conocen y los videos que siguen en YouTube.</p>
         <section><h2 className="angosta text-3xl">Un proyecto de fans</h2><p className="mt-2">Es independiente, gratuito y no oficial. No tiene relación con la banda, sus integrantes, su sello ni sus herederos.</p></section>
         <section><h2 className="angosta text-3xl">Los videos</h2><p className="mt-2">Este sitio no aloja ni descarga videos. Todo se reproduce con el reproductor oficial de YouTube, desde el canal que lo publicó. YouTube solo se carga cuando presionas Reproducir. Si un video desaparece, la ficha queda.</p></section>
-        <section><h2 className="angosta text-3xl">Qué está verificado</h2><p className="mt-2">Las fechas vienen de <a className="enlace" href="https://www.livenirvana.com/" target="_blank" rel="noopener noreferrer">LiveNIRVANA</a>. Las comparamos con la lista de Wikipedia: coinciden {shows.filter((s) => s.contraste.result === "coincide").length} de {shows.length}, y cada ficha explica las diferencias. Wikipedia puede haber tomado datos de LiveNIRVANA, así que la coincidencia ayuda, pero no prueba la fecha. Los setlists salen de ediciones oficiales. Los videos se enlazaron por su título y falta mirarlos uno a uno. Lo que no sabemos aparece como desconocido o pendiente.</p></section>
+        <section><h2 className="angosta text-3xl">Qué está verificado</h2><p className="mt-2">Las fechas vienen de <a className="enlace" href="https://www.livenirvana.com/" target="_blank" rel="noopener noreferrer">LiveNIRVANA</a>. Las comparamos con la lista de Wikipedia: coinciden {shows.filter((s) => s.contraste.result === "coincide").length} de {shows.length}, y cada ficha explica las diferencias. Wikipedia puede haber tomado datos de LiveNIRVANA, así que la coincidencia ayuda, pero no prueba la fecha. Además, {shows.filter((s) => s.respaldo).length} fichas tienen respaldo de discos oficiales o de piezas conservadas en museos. De ahí salen también los setlists. Los videos se enlazaron por su título y falta mirarlos uno a uno. Lo que no sabemos aparece como desconocido o pendiente.</p></section>
         <section><h2 className="angosta text-3xl">Correcciones</h2><p className="mt-2">Cada ficha tiene un botón para corregirla. Los avisos llegan a <a className="enlace" href={`${REPO}/issues`} target="_blank" rel="noopener noreferrer">GitHub</a> y requieren una cuenta gratuita.</p></section>
         <p className="text-ceniza">Catálogo actualizado el {+d} de {MESES[m - 1]} de {a}.</p>
       </div>
