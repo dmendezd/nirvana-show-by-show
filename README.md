@@ -1,6 +1,10 @@
-# Nirvana Live Archive
+# Nirvana Show by Show
 
-Catálogo en revisión de presentaciones de Nirvana, 1987–1994. Proyecto independiente, sin relación con la banda.
+*An independent chronological archive of Nirvana live performances, 1987–1994.*
+
+Catálogo en revisión de las presentaciones de Nirvana. Es un proyecto de fans, no oficial y sin relación con la banda ni sus representantes.
+
+Instagram: [@nirvanashowbyshow](https://www.instagram.com/nirvanashowbyshow/)
 
 - `data/nirvana_catalogo.json`: eventos, grabaciones, sesiones de radio y videos candidatos.
 - `scripts/verificar_youtube.py`: comprueba los videos con la API de YouTube.
@@ -8,7 +12,7 @@ Catálogo en revisión de presentaciones de Nirvana, 1987–1994. Proyecto indep
 
 ## Puesta en marcha
 
-1. Crea un repositorio **público** en GitHub y sube estos archivos con la misma estructura.
+1. Crea en GitHub un repositorio **público** llamado `nirvana-show-by-show` y sube estos archivos con la misma estructura.
 2. En [Google Cloud Console](https://console.cloud.google.com/), crea un proyecto sin asociar una cuenta de facturación.
 3. Activa **YouTube Data API v3** en ese proyecto y crea una **clave de API**.
 4. Edita la clave y restríngela a YouTube Data API v3.
