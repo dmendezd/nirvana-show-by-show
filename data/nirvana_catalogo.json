@@ -1,6 +1,6 @@
 {
  "project": "Nirvana Show by Show",
- "schema_version": "0.5",
+ "schema_version": "0.6",
  "research_date": "2026-12-26",
  "scope": "Presentaciones de Nirvana 1987-1994 según la cronología de LiveNIRVANA. Las sesiones de radio van aparte, en radio_sessions. No incluye sesiones de estudio, ensayos privados ni conciertos cancelados.",
  "status": "No publicar: enlaces de YouTube sin comprobar; fechas basadas en una sola fuente",
@@ -27,9 +27,9 @@
    "video_solo_clip": 12,
    "solo_audio": 143,
    "sin_grabacion": 114,
-   "con_youtube": 124,
-   "videos_youtube": 485,
-   "video_sin_youtube": 1
+   "con_youtube": 126,
+   "videos_youtube": 491,
+   "video_sin_youtube": 2
   },
   "por_ano": {
    "1987": {
@@ -76,9 +76,9 @@
     "video_solo_clip": 2,
     "solo_audio": 23,
     "sin_grabacion": 18,
-    "con_youtube": 16,
-    "videos_youtube": 50,
-    "video_sin_youtube": 0
+    "con_youtube": 18,
+    "videos_youtube": 55,
+    "video_sin_youtube": 1
    },
    "1991": {
     "eventos": 100,
@@ -89,7 +89,7 @@
     "solo_audio": 44,
     "sin_grabacion": 20,
     "con_youtube": 35,
-    "videos_youtube": 154,
+    "videos_youtube": 151,
     "video_sin_youtube": 0
    },
    "1992": {
@@ -101,7 +101,7 @@
     "solo_audio": 14,
     "sin_grabacion": 5,
     "con_youtube": 21,
-    "videos_youtube": 96,
+    "videos_youtube": 104,
     "video_sin_youtube": 1
    },
    "1993": {
@@ -113,7 +113,7 @@
     "solo_audio": 22,
     "sin_grabacion": 9,
     "con_youtube": 18,
-    "videos_youtube": 72,
+    "videos_youtube": 68,
     "video_sin_youtube": 0
    },
    "1994": {
@@ -486,9 +486,9 @@
     "video_solo_clip": 0,
     "solo_audio": 2,
     "sin_grabacion": 2,
-    "con_youtube": 6,
+    "con_youtube": 5,
     "videos_youtube": 22,
-    "video_sin_youtube": 0
+    "video_sin_youtube": 1
    },
    "1990-03": {
     "eventos": 1,
@@ -498,8 +498,8 @@
     "video_solo_clip": 0,
     "solo_audio": 1,
     "sin_grabacion": 0,
-    "con_youtube": 0,
-    "videos_youtube": 0,
+    "con_youtube": 1,
+    "videos_youtube": 1,
     "video_sin_youtube": 0
    },
    "1990-04": {
@@ -510,8 +510,8 @@
     "video_solo_clip": 0,
     "solo_audio": 6,
     "sin_grabacion": 7,
-    "con_youtube": 3,
-    "videos_youtube": 8,
+    "con_youtube": 4,
+    "videos_youtube": 10,
     "video_sin_youtube": 0
    },
    "1990-05": {
@@ -522,8 +522,8 @@
     "video_solo_clip": 0,
     "solo_audio": 4,
     "sin_grabacion": 4,
-    "con_youtube": 1,
-    "videos_youtube": 2,
+    "con_youtube": 2,
+    "videos_youtube": 4,
     "video_sin_youtube": 0
    },
    "1990-08": {
@@ -691,7 +691,7 @@
     "solo_audio": 16,
     "sin_grabacion": 6,
     "con_youtube": 5,
-    "videos_youtube": 24,
+    "videos_youtube": 22,
     "video_sin_youtube": 0
    },
    "1991-11": {
@@ -703,7 +703,7 @@
     "solo_audio": 8,
     "sin_grabacion": 1,
     "con_youtube": 11,
-    "videos_youtube": 53,
+    "videos_youtube": 52,
     "video_sin_youtube": 0
    },
    "1991-12": {
@@ -739,7 +739,7 @@
     "solo_audio": 8,
     "sin_grabacion": 1,
     "con_youtube": 4,
-    "videos_youtube": 17,
+    "videos_youtube": 21,
     "video_sin_youtube": 0
    },
    "1992-06": {
@@ -775,7 +775,7 @@
     "solo_audio": 0,
     "sin_grabacion": 0,
     "con_youtube": 1,
-    "videos_youtube": 5,
+    "videos_youtube": 9,
     "video_sin_youtube": 0
    },
    "1992-09": {
@@ -811,7 +811,7 @@
     "solo_audio": 0,
     "sin_grabacion": 1,
     "con_youtube": 2,
-    "videos_youtube": 12,
+    "videos_youtube": 11,
     "video_sin_youtube": 0
    },
    "1993-04": {
@@ -895,7 +895,7 @@
     "solo_audio": 6,
     "sin_grabacion": 4,
     "con_youtube": 6,
-    "videos_youtube": 21,
+    "videos_youtube": 18,
     "video_sin_youtube": 0
    },
    "1994-01": {
@@ -1067,6 +1067,16 @@
   }
  ],
  "leads_to_check": [],
+ "search_notes": [
+  {
+   "event_date": "1992-02-21",
+   "reason": "Una lista de YouTube (Nirvana Concert History) dice que apareció el primer show en Pink's Garage; buscarlo"
+  },
+  {
+   "event_date": "1990-02-17",
+   "reason": "Los dos videos hallados de Tijuana ya no están disponibles; buscar otra copia"
+  }
+ ],
  "events": [
   {
    "event_id": "nsbs-1987-raymond",
@@ -3800,7 +3810,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": "bRyrPGBIvJg"
+   "featured_youtube_id": null
   },
   {
    "event_id": "nsbs-1990-02-19-phoenix",
@@ -3865,7 +3875,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": null
+   "featured_youtube_id": "DXDpp3utb3g"
   },
   {
    "event_id": "nsbs-1990-04-carbondale",
@@ -4015,7 +4025,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": null
+   "featured_youtube_id": "dxcjpg4D7DQ"
   },
   {
    "event_id": "nsbs-1990-04-17-montreal",
@@ -4383,7 +4393,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": null
+   "featured_youtube_id": "27AU0coFEHY"
   },
   {
    "event_id": "nsbs-1990-05-14-denver",
@@ -5554,7 +5564,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": "WFNX Birthday Bash",
-   "featured_youtube_id": "SCqMXZLPr7k"
+   "featured_youtube_id": "fgdJKFMKqaQ"
   },
   {
    "event_id": "nsbs-1991-09-24-boston",
@@ -6295,7 +6305,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": "lkcEervfZuE"
+   "featured_youtube_id": "aEX5j7jJMM0"
   },
   {
    "event_id": "nsbs-1991-11-04-bristol",
@@ -7237,7 +7247,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": "xIPB70XPub8"
+   "featured_youtube_id": "jEuUBDNLhuQ"
   },
   {
    "event_id": "nsbs-1992-02-02-melbourne-st-kilda",
@@ -7720,7 +7730,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": "Reading Festival",
-   "featured_youtube_id": "JXo9fvxLD_k"
+   "featured_youtube_id": "bW8g522RwNg"
   },
   {
    "event_id": "nsbs-1992-09-09-los-angeles",
@@ -8003,7 +8013,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": "Hollywood Rock",
-   "featured_youtube_id": "MVfQz6O1dHc"
+   "featured_youtube_id": "3ZnO-tyE7vw"
   },
   {
    "event_id": "nsbs-1993-04-09-daly-city",
@@ -9444,7 +9454,7 @@
     "https://www.livenirvana.com/concerts/glance.php"
    ],
    "notes": null,
-   "featured_youtube_id": "HPIGz2HmeeE"
+   "featured_youtube_id": "tyABar3y9rw"
   },
   {
    "event_id": "nsbs-1994-02-23-roma",
@@ -22864,7 +22874,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -29652,25 +29662,6 @@
    "notes": null
   },
   {
-   "youtube_id": "2qSf7JEV_Ek",
-   "url": "https://www.youtube.com/watch?v=2qSf7JEV_Ek",
-   "event_id": "nsbs-1993-12-13-seattle",
-   "recording_id": "nsbs-1993-12-13-seattle-pro-2",
-   "title": "Nirvana - Live And Loud Rehearsal 1993 (Pro#2) (Full)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "ensayo",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
    "youtube_id": "NFVx0HEY7Ho",
    "url": "https://www.youtube.com/watch?v=NFVx0HEY7Ho",
    "event_id": "nsbs-1993-12-13-seattle",
@@ -29688,44 +29679,6 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Set incompleto según su descripción"
-  },
-  {
-   "youtube_id": "ONz4WBvedGA",
-   "url": "https://www.youtube.com/watch?v=ONz4WBvedGA",
-   "event_id": "nsbs-1993-12-13-seattle",
-   "recording_id": null,
-   "title": "Nirvana - The Man Who Sold The World (Live and Loud, Pier 48, Seattle, 1993) (1080p HD)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "una_cancion",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
-   "youtube_id": "lkcEervfZuE",
-   "url": "https://www.youtube.com/watch?v=lkcEervfZuE",
-   "event_id": "nsbs-1991-10-31-seattle",
-   "recording_id": null,
-   "title": "Nirvana (Live At Paramount - Seattle, 1991) (Full Concert)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
   },
   {
    "youtube_id": "_JbTXmSAtRU",
@@ -29789,30 +29742,11 @@
    "url": "https://www.youtube.com/watch?v=nNECGdoHEnU",
    "event_id": "nsbs-1991-10-31-seattle",
    "recording_id": null,
-   "title": "NEW RELEASE (título truncado en el resultado)",
+   "title": "NEW RELEASE - Smells Like Teen Spirit - Nirvana (Live At Paramount)",
    "channel": null,
    "upload_date": null,
    "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
-   "youtube_id": "UP98UlRoXQY",
-   "url": "https://www.youtube.com/watch?v=UP98UlRoXQY",
-   "event_id": "nsbs-1991-10-31-seattle",
-   "recording_id": null,
-   "title": "NIRVANA – PARAMOUNT THEATRE, SEATTLE (OCT 31, 1991) RARE PRO-SHOT VHS",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
+   "coverage_claim": "una_cancion",
    "media_claim": "video",
    "embeddable": null,
    "availability": null,
@@ -29875,7 +29809,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -29884,17 +29818,17 @@
    "url": "https://www.youtube.com/watch?v=JXo9fvxLD_k",
    "event_id": "nsbs-1992-08-30-reading",
    "recording_id": null,
-   "title": "NEW RELEASE (título truncado en el resultado)",
+   "title": "NEW RELEASE - D-7 - Nirvana (Live at Reading - England, 1992)(4K 60 FPS)",
    "channel": null,
    "upload_date": null,
    "duration": null,
-   "coverage_claim": "sin_determinar",
+   "coverage_claim": "una_cancion",
    "media_claim": "video",
    "embeddable": null,
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -29916,25 +29850,6 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
-  },
-  {
-   "youtube_id": "fY11o9RFQdc",
-   "url": "https://www.youtube.com/watch?v=fY11o9RFQdc",
-   "event_id": "nsbs-1993-01-23-rio-de-janeiro",
-   "recording_id": null,
-   "title": "Nirvana - Hollywood Rock RJ 1993 (título truncado en el resultado)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": "Subtitulado en portugués"
   },
   {
    "youtube_id": "8hW-RYcCqHE",
@@ -29989,7 +29904,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -30008,7 +29923,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -30065,7 +29980,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -30103,7 +30018,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -30179,7 +30094,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
   },
@@ -30217,7 +30132,7 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AUD #1, PRO #1b y PRO CLIP"
   },
@@ -30295,7 +30210,7 @@
    "verification_status": "sin_comprobar",
    "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": "Al parecer del canal oficial; confirmar canal"
+   "notes": null
   },
   {
    "youtube_id": "b3I3lo-OcuM",
@@ -30314,7 +30229,7 @@
    "verification_status": "sin_comprobar",
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": "Al parecer del canal oficial; confirmar canal"
+   "notes": null
   },
   {
    "youtube_id": "EvtUI-8sIEU",
@@ -30640,25 +30555,6 @@
    "notes": null
   },
   {
-   "youtube_id": "qX2eX8sp9GY",
-   "url": "https://www.youtube.com/watch?v=qX2eX8sp9GY",
-   "event_id": "nsbs-1993-12-31-oakland",
-   "recording_id": null,
-   "title": "Nirvana LIVE In Oakland 12/31/1993 COMPLETE/REMASTERED AUDIO",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
    "youtube_id": "dPHq_cOjwzM",
    "url": "https://www.youtube.com/watch?v=dPHq_cOjwzM",
    "event_id": "nsbs-1993-12-31-oakland",
@@ -30849,25 +30745,6 @@
    "notes": null
   },
   {
-   "youtube_id": "4dwFZVfwrMM",
-   "url": "https://www.youtube.com/watch?v=4dwFZVfwrMM",
-   "event_id": "nsbs-1991-11-23-gent",
-   "recording_id": null,
-   "title": "Nirvana Live On Vooruit Ghent Belgium 1991 (Full Concert)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
    "youtube_id": "QQtnRDf2FlQ",
    "url": "https://www.youtube.com/watch?v=QQtnRDf2FlQ",
    "event_id": "nsbs-1991-11-23-gent",
@@ -30935,44 +30812,6 @@
    "duration": null,
    "coverage_claim": "sin_determinar",
    "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
-   "youtube_id": "bRyrPGBIvJg",
-   "url": "https://www.youtube.com/watch?v=bRyrPGBIvJg",
-   "event_id": "nsbs-1990-02-17-tijuana",
-   "recording_id": null,
-   "title": "Nirvana Live Iguana's,Tijuana,Mexico 2/17/1990",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
-   "youtube_id": "iVZMgWAcx4w",
-   "url": "https://www.youtube.com/watch?v=iVZMgWAcx4w",
-   "event_id": "nsbs-1990-02-17-tijuana",
-   "recording_id": null,
-   "title": "Nirvana - Blew + destruction (Tijuana 17.2.1990) 60FPS",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "una_cancion",
-   "media_claim": "video",
    "embeddable": null,
    "availability": null,
    "last_checked": null,
@@ -31058,25 +30897,6 @@
    "notes": "AMT #1 y AUD #1"
   },
   {
-   "youtube_id": "5UQn1l93p4c",
-   "url": "https://www.youtube.com/watch?v=5UQn1l93p4c",
-   "event_id": "nsbs-1992-02-06-sydney",
-   "recording_id": null,
-   "title": "Nirvana Live In Sydney, Australia 1992 (Full Concert)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "sin_determinar",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
    "youtube_id": "Q09zssaUxgc",
    "url": "https://www.youtube.com/watch?v=Q09zssaUxgc",
    "event_id": "nsbs-1992-01-31-melbourne-st-kilda",
@@ -31144,25 +30964,6 @@
    "duration": null,
    "coverage_claim": "sin_determinar",
    "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null
-  },
-  {
-   "youtube_id": "xIPB70XPub8",
-   "url": "https://www.youtube.com/watch?v=xIPB70XPub8",
-   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
-   "recording_id": "nsbs-1992-02-01-melbourne-st-kilda-sbd-1",
-   "title": "Nirvana - The Palace, Melbourne, AU 02/01/92 (Remastered)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "audio",
    "embeddable": null,
    "availability": null,
    "last_checked": null,
@@ -31366,7 +31167,7 @@
    "url": "https://www.youtube.com/watch?v=elckowb5r2I",
    "event_id": "nsbs-1991-11-25-amsterdam",
    "recording_id": null,
-   "title": "Nirvana (título truncado en el resultado)",
+   "title": "Nirvana – Live at Paradiso, Amsterdam 1991 (Show Completo) [1080p BluRay]",
    "channel": null,
    "upload_date": null,
    "duration": null,
@@ -31455,6 +31256,329 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null
+  },
+  {
+   "youtube_id": "EeKmX-vL9Io",
+   "url": "https://www.youtube.com/watch?v=EeKmX-vL9Io",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": null,
+   "title": "Nirvana (título truncado en el resultado)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "sin_determinar",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "oC8RYmJCLAU",
+   "url": "https://www.youtube.com/watch?v=oC8RYmJCLAU",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": null,
+   "title": "Nirvana - The Palace, Melbourne, Australia - 1992-02-01 [FM]",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": "Emisión radial FM"
+  },
+  {
+   "youtube_id": "jEuUBDNLhuQ",
+   "url": "https://www.youtube.com/watch?v=jEuUBDNLhuQ",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": null,
+   "title": "Nirvana LIVE in Melbourne, Australia 2/1/1992 (COMPLETE/REMASTERED)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "completo_segun_titulo",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "destacado",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": "LiveNIRVANA solo lista audio para esta fecha"
+  },
+  {
+   "youtube_id": "YHgi9JejVJE",
+   "url": "https://www.youtube.com/watch?v=YHgi9JejVJE",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": "nsbs-1992-02-01-melbourne-st-kilda-sbd-1",
+   "title": "Nirvana - 02/01/92 - The Palace, St. Kilda, Melbourne, Australia",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "ZV3eQXSN6WM",
+   "url": "https://www.youtube.com/watch?v=ZV3eQXSN6WM",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": "nsbs-1992-02-01-melbourne-st-kilda-sbd-2",
+   "title": "Nirvana Live At The Wireless on Double J, Australia 1992 SBD#2",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "A8RKsUXCx80",
+   "url": "https://www.youtube.com/watch?v=A8RKsUXCx80",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "recording_id": "nsbs-1992-02-01-melbourne-st-kilda-sbd-1",
+   "title": "Nirvana - Live at The Palace (2/01/92)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "_5QmvX4AmXw",
+   "url": "https://www.youtube.com/watch?v=_5QmvX4AmXw",
+   "event_id": "nsbs-1992-08-30-reading",
+   "recording_id": "nsbs-1992-08-30-reading-amt-4",
+   "title": "Nirvana - August 30, 1992 - Richfield Avenue (Reading Festival), Reading, UK (AMT #4)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "gp7oJINKrgQ",
+   "url": "https://www.youtube.com/watch?v=gp7oJINKrgQ",
+   "event_id": "nsbs-1992-08-30-reading",
+   "recording_id": "nsbs-1992-08-30-reading-amt-4",
+   "title": "Nirvana - Richfield Avenue (Reading Festival), Reading 1992 (AMT #4)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "x6TKHLnYyUU",
+   "url": "https://www.youtube.com/watch?v=x6TKHLnYyUU",
+   "event_id": "nsbs-1992-08-30-reading",
+   "recording_id": null,
+   "title": "NIRVANA (1992.08.30) Reading, UK @Richfield Avenue (Reading Festival)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "sin_determinar",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "ufDeos0Ym8A",
+   "url": "https://www.youtube.com/watch?v=ufDeos0Ym8A",
+   "event_id": "nsbs-1992-08-30-reading",
+   "recording_id": null,
+   "title": "Nirvana - Live at Reading 1992 (Audience Recording)",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "5WbgV6iiauE",
+   "url": "https://www.youtube.com/watch?v=5WbgV6iiauE",
+   "event_id": "nsbs-1990-04-10-ann-arbor",
+   "recording_id": null,
+   "title": "Nirvana - (Blind Pig, Ann Arbor, MI, USA) 10/04/1990 Cam 1 HD 60FPS",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "DWIzm3ZyiyY",
+   "url": "https://www.youtube.com/watch?v=DWIzm3ZyiyY",
+   "event_id": "nsbs-1990-02-16-long-beach",
+   "recording_id": null,
+   "title": "Nirvana - (Bogart's, Long Beach, CA, USA) 16/02/1990 Cam 2 HD 60FPS",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "XLY9jp2WZr8",
+   "url": "https://www.youtube.com/watch?v=XLY9jp2WZr8",
+   "event_id": "nsbs-1990-02-16-long-beach",
+   "recording_id": null,
+   "title": "Nirvana - (Bogart's, Long Beach, CA, USA) 16/02/1990 Cam 1 HD 60FPS",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "UO-nZrruhtk",
+   "url": "https://www.youtube.com/watch?v=UO-nZrruhtk",
+   "event_id": "nsbs-1990-05-06-atlanta",
+   "recording_id": "nsbs-1990-05-06-atlanta-amt-2",
+   "title": "Nirvana @ The Masquerade - Atlanta, GA [May 6, 1990] Full Show - AMT#2",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "completo_segun_titulo",
+   "media_claim": "video",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "candidato",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": null
+  },
+  {
+   "youtube_id": "27AU0coFEHY",
+   "url": "https://www.youtube.com/watch?v=27AU0coFEHY",
+   "event_id": "nsbs-1990-05-13-lincoln",
+   "recording_id": null,
+   "title": "Nirvana - (Duffy's Tavern, Lincoln, NE, USA) 13/05/1990",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "destacado",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": "LiveNIRVANA solo lista audio para esta fecha"
+  },
+  {
+   "youtube_id": "DXDpp3utb3g",
+   "url": "https://www.youtube.com/watch?v=DXDpp3utb3g",
+   "event_id": "nsbs-1990-03-12-vancouver",
+   "recording_id": null,
+   "title": "Nirvana - (The Town Pump, Vancouver, BC, Canada) 12/03/1990",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "destacado",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": "LiveNIRVANA solo lista audio para esta fecha"
+  },
+  {
+   "youtube_id": "dxcjpg4D7DQ",
+   "url": "https://www.youtube.com/watch?v=dxcjpg4D7DQ",
+   "event_id": "nsbs-1990-04-16-toronto",
+   "recording_id": null,
+   "title": "Nirvana - (Lee's Palace, Toronto, ON, Canada) 16/04/1990",
+   "channel": null,
+   "upload_date": null,
+   "duration": null,
+   "coverage_claim": "sin_determinar",
+   "media_claim": "audio",
+   "embeddable": null,
+   "availability": null,
+   "last_checked": null,
+   "verification_status": "sin_comprobar",
+   "editorial_status": "destacado",
+   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
+   "notes": "LiveNIRVANA solo lista audio para esta fecha"
   }
  ],
  "unassigned_publications": [
@@ -31624,6 +31748,72 @@
    "youtube_id": "Frkg_3GGW4w",
    "event_id": "nsbs-1992-09-26-castaic",
    "title": "Kurt Cobain & Mudhoney - The Money Will Roll Right In [Live 1992]",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "2qSf7JEV_Ek",
+   "event_id": "nsbs-1993-12-13-seattle",
+   "title": "Nirvana - Live And Loud Rehearsal 1993 (Pro#2) (Full)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "ONz4WBvedGA",
+   "event_id": "nsbs-1993-12-13-seattle",
+   "title": "Nirvana - The Man Who Sold The World (Live and Loud, Pier 48, Seattle, 1993) (1080p HD)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "lkcEervfZuE",
+   "event_id": "nsbs-1991-10-31-seattle",
+   "title": "Nirvana (Live At Paramount - Seattle, 1991) (Full Concert)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "UP98UlRoXQY",
+   "event_id": "nsbs-1991-10-31-seattle",
+   "title": "NIRVANA – PARAMOUNT THEATRE, SEATTLE (OCT 31, 1991) RARE PRO-SHOT VHS",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "fY11o9RFQdc",
+   "event_id": "nsbs-1993-01-23-rio-de-janeiro",
+   "title": "Nirvana - Hollywood Rock RJ 1993 (título truncado en el resultado)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "qX2eX8sp9GY",
+   "event_id": "nsbs-1993-12-31-oakland",
+   "title": "Nirvana LIVE In Oakland 12/31/1993 COMPLETE/REMASTERED AUDIO",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "4dwFZVfwrMM",
+   "event_id": "nsbs-1991-11-23-gent",
+   "title": "Nirvana Live On Vooruit Ghent Belgium 1991 (Full Concert)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "bRyrPGBIvJg",
+   "event_id": "nsbs-1990-02-17-tijuana",
+   "title": "Nirvana Live Iguana's,Tijuana,Mexico 2/17/1990",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "iVZMgWAcx4w",
+   "event_id": "nsbs-1990-02-17-tijuana",
+   "title": "Nirvana - Blew + destruction (Tijuana 17.2.1990) 60FPS",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "5UQn1l93p4c",
+   "event_id": "nsbs-1992-02-06-sydney",
+   "title": "Nirvana Live In Sydney, Australia 1992 (Full Concert)",
+   "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "xIPB70XPub8",
+   "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
+   "title": "Nirvana - The Palace, Melbourne, AU 02/01/92 (Remastered)",
    "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
   }
  ],
