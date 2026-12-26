@@ -243,33 +243,78 @@ const Marca = ({ llena }) => (
   <svg width="16" height="20" viewBox="0 0 16 20" aria-hidden="true"><path d="M1.500 1.500h13v16.500L8 13.500 1.500 18z" fill={llena ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" /></svg>
 );
 
-function Reproductor({ s, video }) {
-  const [puesto, setPuesto] = useState(false);
-  const url = `https://www.youtube.com/watch?v=${video.yt}`;
+let api;
+const cargarYouTube = () => (api ??= new Promise((listo, falla) => {
+  if (window.YT?.Player) return listo(window.YT);
+  window.onYouTubeIframeAPIReady = () => listo(window.YT);
+  const s = document.createElement("script");
+  s.src = "https://www.youtube.com/iframe_api";
+  s.onerror = () => { api = null; falla(); };
+  document.head.append(s);
+}));
+
+function Marco({ video, alFallar }) {
+  const caja = useRef(null);
+  useEffect(() => {
+    let reproductor, vigente = true;
+    const hueco = document.createElement("div");
+    caja.current.append(hueco);
+    cargarYouTube().then((YT) => {
+      if (!vigente) return;
+      reproductor = new YT.Player(hueco, {
+        width: "100%", height: "100%", videoId: video.yt, host: "https://www.youtube-nocookie.com",
+        playerVars: { autoplay: 1, rel: 0, playsinline: 1 },
+        events: {
+          onReady: (e) => { e.target.getIframe().title = video.titulo; e.target.playVideo(); },
+          onError: () => vigente && alFallar(video.yt),
+        },
+      });
+    }).catch(() => vigente && alFallar(video.yt));
+    return () => { vigente = false; try { reproductor?.destroy(); } catch { /* ya no existe */ } caja.current?.replaceChildren(); };
+  }, [video.yt]);
+  return <div ref={caja} className="size-full" />;
+}
+
+const NOMBRES = { "4K": "4K", remasterizado: "remasterizado", consola: "sonido de consola" };
+const detalle = (v) => [
+  v.completo ? "Show completo" : ALCANCES[v.alcance], v.medio === "audio" && "solo audio", ...v.calidad.map((c) => NOMBRES[c]),
+].filter(Boolean).join(", ");
+const enlaceYT = (v) => `https://www.youtube.com/watch?v=${v.yt}`;
+
+function Reproductor({ video, andando, alPulsar, alFallar, aviso, mejor }) {
+  const url = enlaceYT(video);
+  const fuera = video.donde === "solo_en_youtube";
   return (
     <div>
       <div className="aspect-video w-full bg-caja">
-        {puesto && !VISTA ? (
-          <iframe className="size-full" title={video.titulo} allowFullScreen referrerPolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            src={`https://www.youtube-nocookie.com/embed/${video.yt}?autoplay=1&rel=0`} />
-        ) : puesto ? (
+        {fuera ? (
+          <a href={url} target="_blank" rel="noopener noreferrer" className="group grid size-full place-content-center justify-items-center gap-4 p-4">
+            <Casete />
+            <span className="text-lg font-semibold group-hover:underline">Ver en YouTube</span>
+          </a>
+        ) : andando && VISTA ? (
           <div className="grid size-full place-content-center justify-items-center gap-4 p-6 text-center">
             <p className="max-w-[42ch]">Aquí irá el reproductor de YouTube. Esta vista previa no permite cargarlo.</p>
             <a className="boton" href={url} target="_blank" rel="noopener noreferrer">Ver en YouTube</a>
           </div>
-        ) : (
-          <button type="button" onClick={() => setPuesto(true)} className="group grid size-full place-content-center justify-items-center gap-4 p-4">
+        ) : andando ? <Marco key={video.yt} video={video} alFallar={alFallar} /> : (
+          <button type="button" onClick={alPulsar} className="group grid size-full place-content-center justify-items-center gap-4 p-4">
             <Casete />
             <span className="text-lg font-semibold group-hover:underline">Reproducir video</span>
           </button>
         )}
       </div>
-      <p className="mt-3 font-semibold">{video.titulo}</p>
+      {aviso && <p role="status" className="mt-3">{aviso}</p>}
+      <p className="mt-3 font-semibold [overflow-wrap:anywhere]">{video.titulo}</p>
       <p className="text-ceniza">
-        {ALCANCES[video.alcance]}{video.medio === "audio" ? ", solo audio" : ""}. Si no carga, <a className="enlace text-etiqueta" href={url} target="_blank" rel="noopener noreferrer">ábrelo en YouTube</a>.
+        {detalle(video)}. {fuera ? "Esta versión solo se puede ver en YouTube." : <>Si no carga, <a className="enlace text-etiqueta" href={url} target="_blank" rel="noopener noreferrer">ábrela en YouTube</a>.</>}
       </p>
       {video.notas && <p className="text-ceniza">{video.notas}.</p>}
+      {mejor && (
+        <p className="mt-4 border border-gris p-4">
+          Hay una versión de mejor calidad que solo se ve en YouTube: <a className="enlace" href={enlaceYT(mejor)} target="_blank" rel="noopener noreferrer">{mejor.titulo}</a> ({detalle(mejor).toLowerCase().replace("4k", "4K")}).
+        </p>
+      )}
     </div>
   );
 }
@@ -285,9 +330,22 @@ const Casete = () => (
 );
 
 function Ficha({ show: s }) {
-  const ordenados = [...s.videos].sort((a, b) => (b.yt === s.destacado) - (a.yt === s.destacado));
-  const [yt, setYt] = useState(ordenados[0]?.yt);
-  const video = s.videos.find((v) => v.yt === yt);
+  const [fallidos, setFallidos] = useState([]);
+  const [andando, setAndando] = useState(false);
+  const [mensaje, setMensaje] = useState("");
+  const ordenados = s.videos.filter((v) => v.donde !== "no_disponible").map((v) => (fallidos.includes(v.yt) ? { ...v, donde: "solo_en_youtube" } : v));
+  const [yt, setYt] = useState(s.destacado ?? ordenados[0]?.yt);
+  const video = ordenados.find((v) => v.yt === yt) ?? ordenados[0];
+  const mejor = ordenados[0]?.donde === "solo_en_youtube" && video && ordenados[0].yt !== video.yt && video.completo ? ordenados[0] : null;
+  const elegir = (v) => { setMensaje(""); setYt(v.yt); setAndando(true); document.getElementById("contenido").scrollIntoView(); };
+  const alFallar = (malo) => {
+    const fuera = [...fallidos, malo];
+    setFallidos(fuera);
+    const quedan = ordenados.filter((v) => v.donde !== "solo_en_youtube" && !fuera.includes(v.yt));
+    const otro = quedan.find((v) => v.completo) ?? (video.completo ? null : quedan[0]);
+    if (otro) { setMensaje("Esa versión no se puede ver fuera de YouTube. Cargamos la siguiente."); setYt(otro.yt); }
+    else { setMensaje("Ninguna versión completa se puede ver aquí. Ábrela en YouTube."); setYt(ordenados[0].yt); setAndando(false); }
+  };
   const i = porId.get(s.id);
   const aviso = `${REPO}/issues/new?title=${encodeURIComponent(`Corrección: ${s.fecha}, ${s.lugar}`)}`;
   const semana = diaSemana(s);
@@ -305,7 +363,7 @@ function Ficha({ show: s }) {
 
       <div className="marco grid gap-x-12 gap-y-12 py-10 lg:grid-cols-[minmax(0,1fr)_22rem]">
         <div className="grid content-start gap-10">
-          {video ? <Reproductor key={yt} s={s} video={video} /> : (
+          {video ? <Reproductor video={video} andando={andando} alPulsar={() => setAndando(true)} alFallar={alFallar} aviso={mensaje} mejor={mejor} /> : (
             <div className="border border-gris p-6">
               <h2 className="text-xl font-semibold">Aún no hay un video enlazado</h2>
               <p className="mt-2 max-w-[60ch] text-ceniza">
@@ -327,12 +385,17 @@ function Ficha({ show: s }) {
             <section>
               <h2 className="angosta text-3xl">Otras publicaciones de este show</h2>
               <ul className="mt-3 border-t border-gris">
-                {ordenados.filter((v) => v.yt !== yt).map((v) => (
+                {ordenados.filter((v) => v.yt !== video.yt).map((v) => (
                   <li key={v.yt} className="border-b border-caja">
-                    <button type="button" className="group w-full py-3 text-left" onClick={() => { setYt(v.yt); document.getElementById("contenido").scrollIntoView(); }}>
-                      <span className="block font-semibold [overflow-wrap:anywhere] group-hover:underline">{v.titulo}</span>
-                      <span className="text-ceniza">{ALCANCES[v.alcance]}{v.medio === "audio" ? ", solo audio" : ""}</span>
-                    </button>
+                    {(() => {
+                      const contenido = <>
+                        <span className="block font-semibold [overflow-wrap:anywhere] group-hover:underline">{v.titulo}</span>
+                        <span className="text-ceniza">{detalle(v)}{v.donde === "solo_en_youtube" ? ". Se abre en YouTube" : ""}</span>
+                      </>;
+                      return v.donde === "solo_en_youtube"
+                        ? <a className="group block py-3" href={enlaceYT(v)} target="_blank" rel="noopener noreferrer">{contenido}</a>
+                        : <button type="button" className="group w-full py-3 text-left" onClick={() => elegir(v)}>{contenido}</button>;
+                    })()}
                   </li>
                 ))}
               </ul>
@@ -357,7 +420,7 @@ function Ficha({ show: s }) {
           <section>
             <h2 className="angosta text-3xl">Qué tan seguro es</h2>
             <p className="mt-2">{s.confianza === "documentada" ? "Presentación documentada." : "Presentación probable: las fuentes no la dan por confirmada."}</p>
-            {video && <p className="mt-2 text-ceniza">Videos sin verificar. La fecha y el alcance vienen de los títulos; nadie los ha contrastado todavía.</p>}
+            {video && <p className="mt-2 text-ceniza">Videos sin verificar. La fecha y la calidad vienen de los títulos, y que estén completos se estima por su duración o su título.</p>}
             <p className="mt-2">{CONTRASTE[s.contraste.result]}{s.contraste.note ? ` ${s.contraste.note}.` : ""}</p>
             {s.respaldo && (
               <>
