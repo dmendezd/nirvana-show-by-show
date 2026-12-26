@@ -1,0 +1,6 @@
+salida/
+__pycache__/
+.env
+node_modules/
+dist/
+vista/
