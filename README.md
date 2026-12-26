@@ -35,3 +35,15 @@ Instagram: [@nirvanashowbyshow](https://www.instagram.com/nirvanashowbyshow/)
 Un video sin alertas existe y se puede insertar. Que el concierto esté completo y bien fechado se confirma viéndolo.
 
 El script no modifica el catálogo. Los resultados se borran a los 28 días porque YouTube limita a 30 la conservación de sus datos.
+
+## Sitio web
+
+Hecho con React, Vite y Tailwind. Lee `data/nirvana_catalogo.json` al compilar, así que cada cambio en ese archivo actualiza el sitio.
+
+```
+npm install
+npm run dev      # versión local
+npm run build    # genera dist/
+```
+
+`.github/workflows/publicar.yml` publica el sitio en GitHub Pages. Requiere elegir "GitHub Actions" como origen en Settings > Pages. No usa claves ni servicios pagados.
