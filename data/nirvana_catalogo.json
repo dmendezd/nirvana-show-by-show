@@ -1,6 +1,6 @@
 {
  "project": "Nirvana Show by Show",
- "schema_version": "1.0",
+ "schema_version": "1.1",
  "research_date": "2026-12-26",
  "scope": "Presentaciones de Nirvana 1987-1994 según la cronología de LiveNIRVANA. Las sesiones de radio van aparte, en radio_sessions. No incluye sesiones de estudio, ensayos privados ni conciertos cancelados.",
  "status": "No publicar: enlaces de YouTube sin comprobar; fechas basadas en una sola fuente",
@@ -28,8 +28,8 @@
    "video_solo_clip": 12,
    "solo_audio": 143,
    "sin_grabacion": 114,
-   "con_youtube": 129,
-   "videos_youtube": 522,
+   "con_youtube": 128,
+   "videos_youtube": 511,
    "video_sin_youtube": 2
   },
   "por_ano": {
@@ -89,8 +89,8 @@
     "video_solo_clip": 2,
     "solo_audio": 44,
     "sin_grabacion": 20,
-    "con_youtube": 36,
-    "videos_youtube": 159,
+    "con_youtube": 35,
+    "videos_youtube": 153,
     "video_sin_youtube": 0
    },
    "1992": {
@@ -102,7 +102,7 @@
     "solo_audio": 14,
     "sin_grabacion": 5,
     "con_youtube": 22,
-    "videos_youtube": 110,
+    "videos_youtube": 108,
     "video_sin_youtube": 1
    },
    "1993": {
@@ -114,7 +114,7 @@
     "solo_audio": 22,
     "sin_grabacion": 9,
     "con_youtube": 18,
-    "videos_youtube": 76,
+    "videos_youtube": 73,
     "video_sin_youtube": 0
    },
    "1994": {
@@ -692,7 +692,7 @@
     "solo_audio": 16,
     "sin_grabacion": 6,
     "con_youtube": 5,
-    "videos_youtube": 24,
+    "videos_youtube": 23,
     "video_sin_youtube": 0
    },
    "1991-11": {
@@ -704,7 +704,7 @@
     "solo_audio": 8,
     "sin_grabacion": 1,
     "con_youtube": 11,
-    "videos_youtube": 54,
+    "videos_youtube": 52,
     "video_sin_youtube": 0
    },
    "1991-12": {
@@ -715,8 +715,8 @@
     "video_solo_clip": 0,
     "solo_audio": 5,
     "sin_grabacion": 1,
-    "con_youtube": 6,
-    "videos_youtube": 24,
+    "con_youtube": 5,
+    "videos_youtube": 21,
     "video_sin_youtube": 0
    },
    "1992-01": {
@@ -740,7 +740,7 @@
     "solo_audio": 8,
     "sin_grabacion": 1,
     "con_youtube": 5,
-    "videos_youtube": 24,
+    "videos_youtube": 23,
     "video_sin_youtube": 0
    },
    "1992-06": {
@@ -776,7 +776,7 @@
     "solo_audio": 0,
     "sin_grabacion": 0,
     "con_youtube": 1,
-    "videos_youtube": 10,
+    "videos_youtube": 9,
     "video_sin_youtube": 0
    },
    "1992-09": {
@@ -812,7 +812,7 @@
     "solo_audio": 0,
     "sin_grabacion": 1,
     "con_youtube": 2,
-    "videos_youtube": 13,
+    "videos_youtube": 12,
     "video_sin_youtube": 0
    },
    "1993-04": {
@@ -896,7 +896,7 @@
     "solo_audio": 6,
     "sin_grabacion": 4,
     "con_youtube": 6,
-    "videos_youtube": 23,
+    "videos_youtube": 21,
     "video_sin_youtube": 0
    },
    "1994-01": {
@@ -2921,7 +2921,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "9eXVdfCXDZE",
+   "featured_youtube_id": "wp-8E1Q0q9Q",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -3336,7 +3336,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "kQsC1UANEOo",
+   "featured_youtube_id": "exmMihf2-s0",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -3992,7 +3992,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "NU5p7pVto5I",
+   "featured_youtube_id": "SvBY-ETbkhM",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -7024,7 +7024,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": "Monsters of Spex",
-   "featured_youtube_id": "M5eJhpmq-FU",
+   "featured_youtube_id": "HbuN55HXb2E",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -8131,7 +8131,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "8YJSHi93a4A",
+   "featured_youtube_id": "2BOS2mC5Amw",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -8373,7 +8373,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "Z53nb74H7Vc",
+   "featured_youtube_id": "aEX5j7jJMM0",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -8875,7 +8875,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "wN29opqAs7Y",
+   "featured_youtube_id": "elckowb5r2I",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -9373,7 +9373,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "6GbRQ6_KDvk",
+   "featured_youtube_id": null,
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -9623,7 +9623,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": "Big Day Out",
-   "featured_youtube_id": "hAO3ZMAQM_s",
+   "featured_youtube_id": "Z5AczTc1YAw",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -10103,7 +10103,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "1nC9pF-LJcs",
+   "featured_youtube_id": "OX0W-A5pMuM",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -10361,7 +10361,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "Y9XgU3xgMYY",
+   "featured_youtube_id": "yghM3jTa_Mg",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -10549,7 +10549,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": "Reading Festival",
-   "featured_youtube_id": "V8vzANlSvzg",
+   "featured_youtube_id": "bW8g522RwNg",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -11665,7 +11665,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "Jrd3i4cmwSI",
+   "featured_youtube_id": "1ZFykfXfzJ0",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -12576,7 +12576,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "dPHq_cOjwzM",
+   "featured_youtube_id": "8fsgvUxO_CQ",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -12980,7 +12980,7 @@
     "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts"
    ],
    "notes": null,
-   "featured_youtube_id": "TNDqDFQXs-M",
+   "featured_youtube_id": "CWfJzB9i0dU",
    "cross_check": {
     "source": "https://en.wikipedia.org/wiki/List_of_Nirvana_concerts",
     "result": "coincide",
@@ -26566,7 +26566,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Reescalado con IA",
-   "priority": 2,
+   "priority": 1,
    "quality": [
     "remasterizado"
    ],
@@ -26660,7 +26660,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 9,
+   "priority": 8,
    "quality": [
     "remasterizado"
    ],
@@ -26710,7 +26710,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 7,
+   "priority": 5,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -26730,10 +26730,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [
     "remasterizado"
    ],
@@ -26758,7 +26758,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 9,
+   "priority": 7,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -26778,10 +26778,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -26804,7 +26804,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "El título dice completo, pero la descripción remite a Dailymotion para verlo entero",
-   "priority": 4,
+   "priority": 2,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -26827,7 +26827,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Empieza en Drain You y otra versión empieza en Breed: posible montaje incompleto",
-   "priority": 10,
+   "priority": 9,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -26850,7 +26850,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 4,
    "quality": [
     "consola"
    ],
@@ -26974,7 +26974,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 10,
+   "priority": 9,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -26997,7 +26997,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 4,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -27743,7 +27743,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 6,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -27791,7 +27791,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #1 y AMT #2 combinados",
-   "priority": 6,
+   "priority": 5,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -28121,7 +28121,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Montaje de dos cámaras",
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -28217,7 +28217,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #2, AUD #1 y AMT #1b combinados",
-   "priority": 2,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -28240,7 +28240,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #1a, #1c y #2 combinados",
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -28405,7 +28405,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 7,
+   "priority": 6,
    "quality": [
     "remasterizado"
    ],
@@ -29115,10 +29115,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -29138,10 +29138,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -30064,7 +30064,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -30136,7 +30136,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -30256,7 +30256,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -30302,7 +30302,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31479,10 +31479,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31502,10 +31502,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31528,7 +31528,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "\"Full Video Concert\" según su descripción",
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31548,10 +31548,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31574,7 +31574,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31594,10 +31594,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Su descripción escribe 11/10/89 en formato día/mes. School empieza cortada",
-   "priority": 3,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31620,7 +31620,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "School empieza cortada",
-   "priority": 4,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31803,10 +31803,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -31826,10 +31826,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -32177,7 +32177,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -32200,7 +32200,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -32223,7 +32223,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -32786,10 +32786,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -32809,10 +32809,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33181,10 +33181,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33207,7 +33207,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33227,10 +33227,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33253,7 +33253,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33324,7 +33324,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Montaje de dos cámaras con AUD #1",
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -33347,7 +33347,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #1, AMT #2 y AUD #1; \"Setlist (Full)\"",
-   "priority": 2,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -33370,7 +33370,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -34510,10 +34510,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Montaje multicámara",
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -34533,10 +34533,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #1 a #3 con AUD #1",
-   "priority": 1,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -34889,7 +34889,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 4,
    "quality": [],
    "complete_estimate": false,
    "playback": "en_el_sitio"
@@ -34937,7 +34937,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -34957,10 +34957,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 5,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -34980,10 +34980,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -35006,7 +35006,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [
     "remasterizado"
    ],
@@ -35054,7 +35054,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [
     "remasterizado"
    ],
@@ -35200,7 +35200,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [
     "remasterizado"
    ],
@@ -35248,7 +35248,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 4,
    "quality": [
     "remasterizado"
    ],
@@ -35273,7 +35273,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 8,
+   "priority": 7,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -35296,7 +35296,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -35319,7 +35319,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 11,
+   "priority": 10,
    "quality": [
     "4K"
    ],
@@ -35344,7 +35344,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 10,
+   "priority": 9,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -35367,7 +35367,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Toma de una sola cámara",
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -35387,10 +35387,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -35413,7 +35413,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 8,
+   "priority": 7,
    "quality": [
     "4K",
     "remasterizado"
@@ -35439,7 +35439,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 7,
+   "priority": 6,
    "quality": [
     "4K",
     "remasterizado"
@@ -35465,7 +35465,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 11,
+   "priority": 10,
    "quality": [],
    "complete_estimate": false,
    "playback": "no_disponible"
@@ -35488,7 +35488,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 8,
+   "priority": 6,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -35511,7 +35511,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [
     "remasterizado",
     "consola"
@@ -35537,7 +35537,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 9,
+   "priority": 8,
    "quality": [
     "4K",
     "remasterizado"
@@ -35563,7 +35563,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Canciones cortadas",
-   "priority": 6,
+   "priority": 5,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -35657,7 +35657,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -35680,7 +35680,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -35703,7 +35703,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -36223,10 +36223,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36249,7 +36249,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36272,7 +36272,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36292,10 +36292,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36318,7 +36318,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 5,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36338,10 +36338,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "AMT #1, AMT #2 y AUD #1",
-   "priority": 2,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -36361,10 +36361,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -36412,7 +36412,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -36764,7 +36764,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36810,7 +36810,7 @@
    "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -36879,7 +36879,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 4,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -36902,7 +36902,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -37070,7 +37070,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": "Emisión de TV, no el concierto entero",
-   "priority": 6,
+   "priority": 4,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -37090,10 +37090,10 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [
     "remasterizado"
    ],
@@ -37118,7 +37118,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 8,
+   "priority": 6,
    "quality": [],
    "complete_estimate": true,
    "playback": "no_disponible"
@@ -37141,7 +37141,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
@@ -37358,7 +37358,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 5,
+   "priority": 4,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -37381,7 +37381,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 6,
+   "priority": 5,
    "quality": [],
    "complete_estimate": false,
    "playback": "solo_en_youtube"
@@ -37427,7 +37427,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 9,
+   "priority": 8,
    "quality": [],
    "complete_estimate": false,
    "playback": "en_el_sitio"
@@ -37450,7 +37450,7 @@
    "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
+   "priority": 2,
    "quality": [
     "remasterizado"
    ],
@@ -37625,32 +37625,6 @@
    "playback": "solo_en_youtube"
   },
   {
-   "youtube_id": "Z53nb74H7Vc",
-   "url": "https://www.youtube.com/watch?v=Z53nb74H7Vc",
-   "event_id": "nsbs-1991-10-31-seattle",
-   "recording_id": null,
-   "title": "Nirvana LIVE @ The Paramount 1991 - Full Concert (4K Remastered)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 1,
-   "quality": [
-    "4K",
-    "remasterizado"
-   ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
    "youtube_id": "ZkRpanqQaP0",
    "url": "https://www.youtube.com/watch?v=ZkRpanqQaP0",
    "event_id": "nsbs-1991-10-31-seattle",
@@ -37668,135 +37642,10 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 6,
+   "priority": 5,
    "quality": [],
    "complete_estimate": false,
    "playback": "en_el_sitio"
-  },
-  {
-   "youtube_id": "r-oe-K_2IO4",
-   "url": "https://www.youtube.com/watch?v=r-oe-K_2IO4",
-   "event_id": "nsbs-1991-11-25-amsterdam",
-   "recording_id": null,
-   "title": "Nirvana - Live At Paradiso, Amsterdam 1991 (Full Concert)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 3,
-   "quality": [],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "shx7OW2_c1w",
-   "url": "https://www.youtube.com/watch?v=shx7OW2_c1w",
-   "event_id": "nsbs-1991-11-25-amsterdam",
-   "recording_id": null,
-   "title": "Nirvana - Live at Paradiso, Amsterdam, 1991 (MULTICAM 4K 60 FPS)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 5,
-   "quality": [
-    "4K",
-    "remasterizado"
-   ],
-   "complete_estimate": false,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "6GbRQ6_KDvk",
-   "url": "https://www.youtube.com/watch?v=6GbRQ6_KDvk",
-   "event_id": "nsbs-1991-12-28-del-mar",
-   "recording_id": null,
-   "title": "Nirvana - Pat O'Brien Pavilion 12/28/91 (Remastered)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "audio",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 1,
-   "quality": [
-    "remasterizado",
-    "consola"
-   ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "TUnjRid3QjA",
-   "url": "https://www.youtube.com/watch?v=TUnjRid3QjA",
-   "event_id": "nsbs-1991-12-28-del-mar",
-   "recording_id": null,
-   "title": "Nirvana - Pat O'Brien Pavilion, Del Mar, CA, US 12/28/1991 [SBD]",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "audio",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 2,
-   "quality": [
-    "consola"
-   ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "PAzOwTr5C5M",
-   "url": "https://www.youtube.com/watch?v=PAzOwTr5C5M",
-   "event_id": "nsbs-1991-12-28-del-mar",
-   "recording_id": null,
-   "title": "Nirvana - 12/28/91 - Pat O'Brien Pavilion, Del Mar Fairgrounds, Del Mar, CA",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "audio",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 3,
-   "quality": [
-    "consola"
-   ],
-   "complete_estimate": false,
-   "playback": "solo_en_youtube"
   },
   {
    "youtube_id": "LSzGfyKkWbc",
@@ -37824,31 +37673,6 @@
    "playback": "en_el_sitio"
   },
   {
-   "youtube_id": "1nC9pF-LJcs",
-   "url": "https://www.youtube.com/watch?v=1nC9pF-LJcs",
-   "event_id": "nsbs-1992-02-19-tokyo",
-   "recording_id": null,
-   "title": "Nirvana Nakano Sunplaza, Tokyo, Japan 02/19/92 (SBD #1)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "audio",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 1,
-   "quality": [
-    "consola"
-   ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
    "youtube_id": "OX0W-A5pMuM",
    "url": "https://www.youtube.com/watch?v=OX0W-A5pMuM",
    "event_id": "nsbs-1992-02-19-tokyo",
@@ -37863,14 +37687,14 @@
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
+   "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 2,
+   "priority": 1,
    "quality": [
     "consola"
    ],
-   "complete_estimate": false,
+   "complete_estimate": true,
    "playback": "solo_en_youtube"
   },
   {
@@ -37891,35 +37715,33 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [
     "consola"
    ],
-   "complete_estimate": false,
+   "complete_estimate": true,
    "playback": "solo_en_youtube"
   },
   {
-   "youtube_id": "V8vzANlSvzg",
-   "url": "https://www.youtube.com/watch?v=V8vzANlSvzg",
-   "event_id": "nsbs-1992-08-30-reading",
+   "youtube_id": "zKmDDPpWQqs",
+   "url": "https://www.youtube.com/watch?v=zKmDDPpWQqs",
+   "event_id": "nsbs-1992-09-11-seattle",
    "recording_id": null,
-   "title": "Nirvana - Reading 1992 - Full Show - [Remastered/60fps/~Pro-Shot]",
+   "title": "Nirvana - 09/11/92 - Seattle Center Coliseum (WMIC Benefit), Seattle, WA",
    "channel": null,
    "upload_date": null,
    "duration": null,
-   "coverage_claim": "completo_segun_titulo",
+   "coverage_claim": "sin_determinar",
    "media_claim": "video",
    "embeddable": null,
    "availability": null,
    "last_checked": null,
    "verification_status": "sin_comprobar",
-   "editorial_status": "destacado",
+   "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 1,
-   "quality": [
-    "remasterizado"
-   ],
+   "priority": 2,
+   "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
   },
@@ -37943,30 +37765,7 @@
    "notes": null,
    "priority": 3,
    "quality": [],
-   "complete_estimate": false,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "zKmDDPpWQqs",
-   "url": "https://www.youtube.com/watch?v=zKmDDPpWQqs",
-   "event_id": "nsbs-1992-09-11-seattle",
-   "recording_id": null,
-   "title": "Nirvana - 09/11/92 - Seattle Center Coliseum (WMIC Benefit), Seattle, WA",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "sin_determinar",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 4,
-   "quality": [],
-   "complete_estimate": false,
+   "complete_estimate": true,
    "playback": "solo_en_youtube"
   },
   {
@@ -37993,32 +37792,6 @@
    "playback": "en_el_sitio"
   },
   {
-   "youtube_id": "cByah1ppfIY",
-   "url": "https://www.youtube.com/watch?v=cByah1ppfIY",
-   "event_id": "nsbs-1993-01-23-rio-de-janeiro",
-   "recording_id": null,
-   "title": "Nirvana - Hollywood Rock Festival, Rio de Janeiro, BR, 1993 Alternate version (4K 60 FPS)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "parcial",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 3,
-   "quality": [
-    "4K",
-    "remasterizado"
-   ],
-   "complete_estimate": false,
-   "playback": "solo_en_youtube"
-  },
-  {
    "youtube_id": "dO4jjwSV9AM",
    "url": "https://www.youtube.com/watch?v=dO4jjwSV9AM",
    "event_id": "nsbs-1993-11-18-new-york",
@@ -38041,29 +37814,6 @@
     "4K",
     "remasterizado"
    ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
-   "youtube_id": "KBtovzxWx4E",
-   "url": "https://www.youtube.com/watch?v=KBtovzxWx4E",
-   "event_id": "nsbs-1993-12-13-seattle",
-   "recording_id": null,
-   "title": "Nirvana - MTV Live And Loud 1993 (Full Concert)",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 3,
-   "quality": [],
    "complete_estimate": true,
    "playback": "solo_en_youtube"
   },
@@ -38094,31 +37844,6 @@
    "playback": "solo_en_youtube"
   },
   {
-   "youtube_id": "p6N1Utg-gks",
-   "url": "https://www.youtube.com/watch?v=p6N1Utg-gks",
-   "event_id": "nsbs-1993-12-30-inglewood",
-   "recording_id": null,
-   "title": "Nirvana - Great Western Forum Inglewood CA, 30 Dec 1993 AMT 1 + AMT 2 + SBD MIX... FULL CONCERT",
-   "channel": null,
-   "upload_date": null,
-   "duration": null,
-   "coverage_claim": "completo_segun_titulo",
-   "media_claim": "video",
-   "embeddable": null,
-   "availability": null,
-   "last_checked": null,
-   "verification_status": "sin_comprobar",
-   "editorial_status": "candidato",
-   "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
-   "notes": null,
-   "priority": 2,
-   "quality": [
-    "consola"
-   ],
-   "complete_estimate": true,
-   "playback": "solo_en_youtube"
-  },
-  {
    "youtube_id": "aWeWMQeT9r8",
    "url": "https://www.youtube.com/watch?v=aWeWMQeT9r8",
    "event_id": "nsbs-1993-12-30-inglewood",
@@ -38136,7 +37861,7 @@
    "editorial_status": "destacado",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 3,
+   "priority": 2,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -38159,7 +37884,7 @@
    "editorial_status": "candidato",
    "discovery_source": "Búsqueda web en youtube.com, diciembre de 2026",
    "notes": null,
-   "priority": 4,
+   "priority": 3,
    "quality": [],
    "complete_estimate": true,
    "playback": "en_el_sitio"
@@ -38586,6 +38311,72 @@
    "event_id": "nsbs-1992-02-01-melbourne-st-kilda",
    "title": "Nirvana - The Palace, Melbourne, AU 02/01/92 (Remastered)",
    "reason": "Eliminado, privado o ID incorrecto en la comprobación del 2026-12-26"
+  },
+  {
+   "youtube_id": "Z53nb74H7Vc",
+   "event_id": "nsbs-1991-10-31-seattle",
+   "title": "Nirvana LIVE @ The Paramount 1991 - Full Concert (4K Remastered)",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "V8vzANlSvzg",
+   "event_id": "nsbs-1992-08-30-reading",
+   "title": "Nirvana - Reading 1992 - Full Show - [Remastered/60fps/~Pro-Shot]",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "KBtovzxWx4E",
+   "event_id": "nsbs-1993-12-13-seattle",
+   "title": "Nirvana - MTV Live And Loud 1993 (Full Concert)",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "r-oe-K_2IO4",
+   "event_id": "nsbs-1991-11-25-amsterdam",
+   "title": "Nirvana - Live At Paradiso, Amsterdam 1991 (Full Concert)",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "6GbRQ6_KDvk",
+   "event_id": "nsbs-1991-12-28-del-mar",
+   "title": "Nirvana - Pat O'Brien Pavilion 12/28/91 (Remastered)",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "TUnjRid3QjA",
+   "event_id": "nsbs-1991-12-28-del-mar",
+   "title": "Nirvana - Pat O'Brien Pavilion, Del Mar, CA, US 12/28/1991 [SBD]",
+   "reason": "Eliminado de YouTube al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "shx7OW2_c1w",
+   "event_id": "nsbs-1991-11-25-amsterdam",
+   "title": "Nirvana - Live at Paradiso, Amsterdam, 1991 (MULTICAM 4K 60 FPS)",
+   "reason": "Bloqueado en Chile al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "1nC9pF-LJcs",
+   "event_id": "nsbs-1992-02-19-tokyo",
+   "title": "Nirvana Nakano Sunplaza, Tokyo, Japan 02/19/92 (SBD #1)",
+   "reason": "Bloqueado en Chile al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "PAzOwTr5C5M",
+   "event_id": "nsbs-1991-12-28-del-mar",
+   "title": "Nirvana - 12/28/91 - Pat O'Brien Pavilion, Del Mar Fairgrounds, Del Mar, CA",
+   "reason": "Bloqueado en Chile al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "cByah1ppfIY",
+   "event_id": "nsbs-1993-01-23-rio-de-janeiro",
+   "title": "Nirvana - Hollywood Rock Festival, Rio de Janeiro, BR, 1993 Alternate version (4K 60 FPS)",
+   "reason": "Bloqueado en Chile al comprobarlo el 2026-12-26"
+  },
+  {
+   "youtube_id": "p6N1Utg-gks",
+   "event_id": "nsbs-1993-12-30-inglewood",
+   "title": "Nirvana - Great Western Forum Inglewood CA, 30 Dec 1993 AMT 1 + AMT 2 + SBD MIX... FULL CONCERT",
+   "reason": "Bloqueado en Chile al comprobarlo el 2026-12-26"
   }
  ],
  "playlists_to_review": [
